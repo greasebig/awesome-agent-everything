@@ -8,7 +8,7 @@
         "open-source",
         "closed-source"
       ],
-      "stars": 31098,
+      "stars": 31152,
       "description": "A list of AI autonomous agents"
     },
     {
@@ -28,7 +28,7 @@
         "agent-list",
         "curated"
       ],
-      "stars": 3020,
+      "stars": 3026,
       "description": "🤖 Awesome list of AI Agents"
     },
     {
@@ -38,7 +38,7 @@
         "frameworks",
         "multi-agent"
       ],
-      "stars": 2436,
+      "stars": 2438,
       "description": "agentUniverse is a LLM multi-agent framework that allows developers to easily build multi-agent applications. "
     },
     {
@@ -49,7 +49,7 @@
         "monthly-updated",
         "340-plus"
       ],
-      "stars": 2095,
+      "stars": 2098,
       "description": "🤖 The most comprehensive list of AI agents, frameworks & tools in 2026. 300+ resources · 20+ categories · Updated monthly."
     },
     {
@@ -60,7 +60,7 @@
         "tutorials",
         "tools"
       ],
-      "stars": 2034,
+      "stars": 2033,
       "description": "🤖 A comprehensive list of 1,500+ resources and tools related to AI agents."
     },
     {
@@ -70,7 +70,7 @@
         "frameworks",
         "research"
       ],
-      "stars": 1816,
+      "stars": 1817,
       "description": "A curated list of resources about AI agents for Computer Use, including research papers, projects, frameworks, and tools."
     },
     {
@@ -80,7 +80,7 @@
         "llm-agents",
         "frameworks"
       ],
-      "stars": 1630,
+      "stars": 1631,
       "description": "A curated list of awesome LLM agents frameworks."
     },
     {
@@ -89,7 +89,7 @@
       "tags": [
         "frameworks"
       ],
-      "stars": 1619,
+      "stars": 1620,
       "description": "🔥 A list of tools, frameworks, and resources for building AI web agents"
     },
     {
@@ -99,7 +99,7 @@
         "coding",
         "harness"
       ],
-      "stars": 1504,
+      "stars": 1507,
       "description": "Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider, Goose), platform agents (Claude Code, Codex, Gemini CLI), parallel runners, autonomous loops, and agent infrastructure. "
     },
     {
@@ -117,7 +117,7 @@
       "tags": [
         "frameworks"
       ],
-      "stars": 850,
+      "stars": 852,
       "description": "A curated collection of awesome AI Agents and LLM Apps built with multiple tech stacks, showcasing real-world implementations using OpenAI, Gemini, local models, and various AI frameworks."
     },
     {
@@ -127,7 +127,7 @@
         "coding",
         "frameworks"
       ],
-      "stars": 653,
+      "stars": 654,
       "description": "200 production-grade DESIGN.md design systems for the world's best apps. Framework-neutral plus SwiftUI, Jetpack Compose, and Expo. Hand one to your AI agent, ship pixel-matched UI."
     },
     {
@@ -137,7 +137,7 @@
         "frameworks",
         "skills"
       ],
-      "stars": 516,
+      "stars": 521,
       "description": "Awesome list of 女娲.skill — 用女娲蒸馏的人物思维框架合集 | Distilled human thinking frameworks for Claude Code"
     },
     {
@@ -164,7 +164,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 369,
+      "stars": 403,
       "description": "MCPSDK.dev(ToolSDK.ai)'s Awesome MCP Servers and Packages Registry and Database with Structured JSON configurations. Supports OAuth2.1, DCR..."
     },
     {
@@ -175,7 +175,7 @@
         "frameworks",
         "research"
       ],
-      "stars": 358,
+      "stars": 359,
       "description": "Awesome AI Agents for 2026 - 300+ AI Agents, Frameworks & Coding • Creative • Voice • Research • Enterprise. Comparison guides, benchmarks & deep dives"
     },
     {
@@ -184,7 +184,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 336,
+      "stars": 337,
       "description": "AI Agent 资源汇总，不限于基础概念、Harness 实践、RAG、测评基准、感知记忆、开源项目推荐、核心论文、开源项目等"
     },
     {
@@ -193,7 +193,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 309,
+      "stars": 310,
       "description": "🚀 Curated list of x402 resources: HTTP 402 Payment Required protocol for blockchain payments, crypto micropayments, AI agents, API monetization. Includes SDKs (TypeScript, Python, Rust), examples, facilitators (Coinbase, Cloudflare), MCP integration, tutorials. Accept USDC payments with one line of code. Perfect for AI agent economy."
     },
     {
@@ -205,7 +205,7 @@
         "security",
         "skills"
       ],
-      "stars": 297,
+      "stars": 299,
       "description": "🛡️ A curated list of resources on agent skills security: attacks, defenses, frameworks, and benchmarks for securing AI agent tool use and skill ecosystems"
     },
     {
@@ -224,7 +224,7 @@
       "tags": [
         "frameworks"
       ],
-      "stars": 253,
+      "stars": 254,
       "description": "🤖 A curated list of AI Agent frameworks, tools, platforms, and resources for 2026 — the year agents went mainstream"
     },
     {
@@ -243,7 +243,7 @@
         "frameworks",
         "mcp"
       ],
-      "stars": 158,
+      "stars": 168,
       "description": "A curated collection of cutting-edge AI agent frameworks, developer tools, and automation resources — by AI Pulse Georgia"
     },
     {
@@ -263,7 +263,7 @@
         "mcp",
         "multi-agent"
       ],
-      "stars": 136,
+      "stars": 137,
       "description": "An improved multi-agent AIOps and RAG platform for OnCall troubleshooting, featuring LangGraph-based diagnosis workflows, Milvus vector search, MCP tool integration, Prometheus alert knowledge from awesome-prometheus-alerts, and sanitized configuration for safe public deployment."
     },
     {
@@ -273,7 +273,7 @@
         "mcp",
         "multi-agent"
       ],
-      "stars": 136,
+      "stars": 137,
       "description": "An improved multi-agent AIOps and RAG platform for OnCall troubleshooting, featuring LangGraph-based diagnosis workflows, Milvus vector search, MCP tool integration, Prometheus alert knowledge from awesome-prometheus-alerts, and sanitized configuration for safe public deployment."
     },
     {
@@ -284,7 +284,7 @@
         "mcp",
         "multi-agent"
       ],
-      "stars": 116,
+      "stars": 118,
       "description": "⭐ Curated list of AI Agent frameworks: AutoGen, CrewAI, MetaGPT, LangGraph, Swarms. Multi-Agent Systems, Swarm Intelligence, A2A Protocol, MCP Protocol. LLM Agents, Agentic AI, Agent Workflows."
     },
     {
@@ -306,7 +306,7 @@
         "research",
         "security"
       ],
-      "stars": 105,
+      "stars": 106,
       "description": "A curated list of AI agent frameworks, tools, platforms, research papers, and resources"
     },
     {
@@ -335,7 +335,7 @@
         "frameworks",
         "multi-agent"
       ],
-      "stars": 85,
+      "stars": 88,
       "description": "A curated list of AI Agent Swarm frameworks, multi-agent orchestration, swarm intelligence, and collaborative agent systems."
     },
     {
@@ -346,7 +346,7 @@
         "security",
         "skills"
       ],
-      "stars": 85,
+      "stars": 87,
       "description": "Curated + scored map of official MCP servers and agents for DevOps, Cloud, SRE, and Platform Engineering — every entry rated on production access, approval gates, and audit evidence."
     },
     {
@@ -375,7 +375,7 @@
         "mcp",
         "security"
       ],
-      "stars": 71,
+      "stars": 74,
       "description": "🛡️ A curated list of tools, frameworks, standards, and resources for AI agent governance, safety, and compliance"
     },
     {
@@ -536,6 +536,17 @@
       "description": "A curated list of AI agents, frameworks, and tools that automate tasks, enhance workflows, and push the boundaries of artificial intelligence ⚙️"
     },
     {
+      "repo": "Autonomous-Agent-Team/Awesome-GUI-Agent-Safety",
+      "category": "frameworks",
+      "tags": [
+        "frameworks",
+        "research",
+        "security"
+      ],
+      "stars": 22,
+      "description": "A curated collection of research works on GUI Agent Safety, covering benchmarks, attacks, defenses, and evaluation frameworks."
+    },
+    {
       "repo": "frangelbarrera/awesome-ai-agents",
       "category": "frameworks",
       "tags": [
@@ -553,17 +564,6 @@
       ],
       "stars": 22,
       "description": "AladdinAI: open-source BYOI (Bring Your Own Infrastructure) AI Agent platform. Connect your own VMs, NVIDIA NIM, OpenAI, Anthropic, Ollama — build and manage AI agents visually."
-    },
-    {
-      "repo": "Autonomous-Agent-Team/Awesome-GUI-Agent-Safety",
-      "category": "frameworks",
-      "tags": [
-        "frameworks",
-        "research",
-        "security"
-      ],
-      "stars": 21,
-      "description": "A curated collection of research works on GUI Agent Safety, covering benchmarks, attacks, defenses, and evaluation frameworks."
     },
     {
       "repo": "oskar-j/awesome-sim-software",
@@ -1312,7 +1312,7 @@
         "research",
         "skills"
       ],
-      "stars": 6083,
+      "stars": 6101,
       "description": "A curated list of awesome skills, tools, integrations, and resources for Hermes Agent by Nous Research"
     },
     {
@@ -1322,7 +1322,7 @@
         "research",
         "skills"
       ],
-      "stars": 5183,
+      "stars": 5372,
       "description": "🔬 A curated collection of 23,000+ agent skills for empirical research across 8 social science disciplines. | 精选 23,000+ AI Agent 技能库，覆盖8大社会科学学科的实证研究。CoPaper.AI 20分钟完成一篇可复现的规范实证论文，并支持用户上传 Skills。-- Maintained by CoPaper.AI from Stanford REAP."
     },
     {
@@ -1344,7 +1344,7 @@
       "tags": [
         "research"
       ],
-      "stars": 2608,
+      "stars": 2609,
       "description": "A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch."
     },
     {
@@ -1353,7 +1353,7 @@
       "tags": [
         "research"
       ],
-      "stars": 2608,
+      "stars": 2609,
       "description": "A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch."
     },
     {
@@ -1362,7 +1362,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 2533,
+      "stars": 2530,
       "description": "[Survey] A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems"
     },
     {
@@ -1371,7 +1371,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 2533,
+      "stars": 2530,
       "description": "[Survey] A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems"
     },
     {
@@ -1381,7 +1381,7 @@
         "llm-powered",
         "research"
       ],
-      "stars": 2259,
+      "stars": 2258,
       "description": "Awesome things about LLM-powered agents. Papers / Repos / Blogs / ..."
     },
     {
@@ -1399,7 +1399,7 @@
       "tags": [
         "research"
       ],
-      "stars": 2191,
+      "stars": 2192,
       "description": "📰 Must-read papers and blogs on LLM based Long Context Modeling 🔥"
     },
     {
@@ -1411,8 +1411,17 @@
         "research",
         "skills"
       ],
-      "stars": 2141,
+      "stars": 2145,
       "description": "A curated list of skills, plugins, tools, integrations, and resources for Hermes Agent by Nous Research"
+    },
+    {
+      "repo": "zchoi/Awesome-Embodied-Robotics-and-Agent",
+      "category": "papers",
+      "tags": [
+        "research"
+      ],
+      "stars": 1931,
+      "description": "This is a curated list of \"Embodied AI or robot with Large Language Models\" research. Watch this repository for the latest updates! 🔥"
     },
     {
       "repo": "xhyumiracle/Awesome-AgenticLLM-RL-Papers",
@@ -1424,21 +1433,12 @@
       "description": ""
     },
     {
-      "repo": "zchoi/Awesome-Embodied-Robotics-and-Agent",
-      "category": "papers",
-      "tags": [
-        "research"
-      ],
-      "stars": 1928,
-      "description": "This is a curated list of \"Embodied AI or robot with Large Language Models\" research. Watch this repository for the latest updates! 🔥"
-    },
-    {
       "repo": "VoltAgent/awesome-ai-agent-papers",
       "category": "papers",
       "tags": [
         "research"
       ],
-      "stars": 1922,
+      "stars": 1927,
       "description": "A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous systems."
     },
     {
@@ -1448,7 +1448,7 @@
         "research",
         "security"
       ],
-      "stars": 1782,
+      "stars": 1785,
       "description": "A curated list of public-source, research, and commercial tools for AI security and AI-assisted cybersecurity — autotriage, agent security, AI/ML supply chain, pentest agents, AI SAST, LLM-driven fuzzing, threat intelligence, SOC/SIEM triage, reverse engineering, LLM red-teaming, and more."
     },
     {
@@ -1468,7 +1468,7 @@
         "research",
         "security"
       ],
-      "stars": 1683,
+      "stars": 1686,
       "description": "The community's most comprehensive, continuously-updated index of research on Large Language Models for software vulnerability detection — papers across function-level, repository-level, agentic, and smart-contract detection, plus datasets, benchmarks, and surveys."
     },
     {
@@ -1477,7 +1477,7 @@
       "tags": [
         "research"
       ],
-      "stars": 1439,
+      "stars": 1440,
       "description": "A curated list of papers and resources based on the survey \"Agentic Reasoning for Large Language Models\""
     },
     {
@@ -1506,7 +1506,7 @@
         "research",
         "skills"
       ],
-      "stars": 1039,
+      "stars": 1057,
       "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution."
     },
     {
@@ -1543,7 +1543,7 @@
       "tags": [
         "research"
       ],
-      "stars": 740,
+      "stars": 743,
       "description": "Curated systems, benchmarks, and papers etc. on memory for LLMs/MLLMs --- long-term context, retrieval, and reasoning."
     },
     {
@@ -1553,7 +1553,7 @@
         "mcp",
         "research"
       ],
-      "stars": 728,
+      "stars": 731,
       "description": "A curated list of AI tools, libraries, and resources for economics research, teaching, and policy analysis. Maintained by the OpenEcon team."
     },
     {
@@ -1563,7 +1563,7 @@
         "research",
         "skills"
       ],
-      "stars": 695,
+      "stars": 712,
       "description": "Curated, install-ready skills for Hermes Agent. 85 built-in + 78 community skills, plugins, and tools for the self-improving AI agent from Nous Research. Cross-compatible with Claude Code, OpenClaw, Cursor, and Windsurf."
     },
     {
@@ -1582,7 +1582,7 @@
         "research",
         "skills"
       ],
-      "stars": 605,
+      "stars": 610,
       "description": "An open, curated collection of Agent Skills for scientific research — clone it, use it, extend it!"
     },
     {
@@ -1592,7 +1592,7 @@
         "research",
         "skills"
       ],
-      "stars": 497,
+      "stars": 500,
       "description": "A Survey of Self-Evolving Agents | A curated list of resources (surveys, papers, benchmarks, and opensource projects) on Self-Evolving Agents."
     },
     {
@@ -1602,7 +1602,7 @@
         "research",
         "skills"
       ],
-      "stars": 478,
+      "stars": 479,
       "description": "An open, collaboratively-built repository for AI-assisted scientific research — collecting and curating agents, skills, workflows, tools, and best practices across the full research lifecycle.面向 AI 辅助科研的开放共建仓库 收集和沉淀科研全流程中的 agents、skills、workflows、tools 与最佳实践"
     },
     {
@@ -1627,7 +1627,7 @@
         "research",
         "skills"
       ],
-      "stars": 446,
+      "stars": 450,
       "description": "A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness (DSH). Visualization · PPT · Coding · Agents · Loops (auto-research) and more. #dsh"
     },
     {
@@ -1673,7 +1673,7 @@
       "tags": [
         "research"
       ],
-      "stars": 322,
+      "stars": 320,
       "description": "Survey and paper list on efficiency-guided LLM agents (memory, tool learning, planning)."
     },
     {
@@ -1683,7 +1683,7 @@
         "mcp",
         "research"
       ],
-      "stars": 311,
+      "stars": 315,
       "description": "Curated real-world use cases for Hermes Agent — the self-improving AI agent from Nous Research. Backed by primary sources."
     },
     {
@@ -1703,7 +1703,7 @@
         "research",
         "skills"
       ],
-      "stars": 274,
+      "stars": 297,
       "description": "面向中文用户的学术论文与科研 Agent Skill 每日排行榜 · 自动搜索、过滤并排名 GitHub 上的 Claude Code / Codex / OpenCode 科研 Skill 仓库"
     },
     {
@@ -1742,7 +1742,7 @@
       "tags": [
         "research"
       ],
-      "stars": 254,
+      "stars": 255,
       "description": "[Up-To-Date] Awesome Agent Memory Paper Resource"
     },
     {
@@ -1751,7 +1751,7 @@
       "tags": [
         "research"
       ],
-      "stars": 253,
+      "stars": 254,
       "description": ""
     },
     {
@@ -1760,7 +1760,7 @@
       "tags": [
         "research"
       ],
-      "stars": 246,
+      "stars": 247,
       "description": "Awesome Papers related to Agent Memory: methods, benchmarks and surveys. Website: https://yyyujintang.github.io/Awesome-Agent-Memory-Papers/"
     },
     {
@@ -1770,7 +1770,7 @@
         "harness",
         "research"
       ],
-      "stars": 236,
+      "stars": 237,
       "description": "The official GitHub page for the paper \"Agent Systems with Harness Engineering\""
     },
     {
@@ -1780,7 +1780,7 @@
         "research",
         "skills"
       ],
-      "stars": 230,
+      "stars": 233,
       "description": "A curated collection of AI agent skills for biomedical research, covering genomics, proteomics, single-cell analysis, clinical AI, and protein design."
     },
     {
@@ -1790,7 +1790,7 @@
         "harness",
         "research"
       ],
-      "stars": 227,
+      "stars": 228,
       "description": "AI4AI Survey: can AI reliably improve AI? 223 papers on long-horizon agents, benchmarks, harness design, and recursive self-improvement · updated weekly"
     },
     {
@@ -1809,7 +1809,7 @@
         "research",
         "skills"
       ],
-      "stars": 220,
+      "stars": 221,
       "description": "来自顶尖研究机构的 AI 论文写作 Prompt 模板库与 Agent Skills 集合 ✨"
     },
     {
@@ -1818,7 +1818,7 @@
       "tags": [
         "research"
       ],
-      "stars": 220,
+      "stars": 219,
       "description": ""
     },
     {
@@ -1828,7 +1828,7 @@
         "research",
         "skills"
       ],
-      "stars": 192,
+      "stars": 199,
       "description": "AI Agent Skills for 3D Gaussian Splatting, NeRF & Computer Graphics Research. 531+ methods, 23 categories, 10 skills. OpenClaw / Claude Code compatible."
     },
     {
@@ -1838,8 +1838,17 @@
         "research",
         "skills"
       ],
-      "stars": 190,
+      "stars": 191,
       "description": "Prompt packs that make any AI agent a LaTeX expert — fix errors, polish writing, format for venues, read papers, recover source"
+    },
+    {
+      "repo": "Always-On-Intelligence/awesome-always-on-personal-intelligence",
+      "category": "papers",
+      "tags": [
+        "research"
+      ],
+      "stars": 182,
+      "description": "Reading list for the survey Always-On Personal Intelligence: papers, benchmarks, and products on always-on personal AI assistants and LLM agents, covering proactive agents, agent memory, self-evolving agents, wearable AI and smart glasses, GUI and mobile agents, and home robots, organized by Sensing, Memory, and Action."
     },
     {
       "repo": "EuniAI/awesome-code-agents",
@@ -1880,17 +1889,8 @@
         "security",
         "skills"
       ],
-      "stars": 158,
+      "stars": 159,
       "description": "A carefully curated list of awesome OpenClaw resources — not everything, just the best.  Skills · Plugins · MCP · Tools · Deployments · Security · Research · Alternatives。精心策划的 OpenClaw 优质资源大合集 —— 不求大而全，只求真有用。 "
-    },
-    {
-      "repo": "Always-On-Intelligence/awesome-always-on-personal-intelligence",
-      "category": "papers",
-      "tags": [
-        "research"
-      ],
-      "stars": 157,
-      "description": "Reading list for the survey Always-On Personal Intelligence: papers, benchmarks, and products on always-on personal AI assistants and LLM agents, covering proactive agents, agent memory, self-evolving agents, wearable AI and smart glasses, GUI and mobile agents, and home robots, organized by Sensing, Memory, and Action."
     },
     {
       "repo": "AmanPriyanshu/Awesome-AI-For-Security",
@@ -1952,23 +1952,23 @@
       "description": "A Collection of High Quality research papers and open-source projects about LLM-agents"
     },
     {
-      "repo": "IBM/awesome-agentic-workflow-optimization",
-      "category": "papers",
-      "tags": [
-        "research"
-      ],
-      "stars": 91,
-      "description": "Survey paper: From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents."
-    },
-    {
       "repo": "scienceaix/agentskills",
       "category": "papers",
       "tags": [
         "research",
         "skills"
       ],
-      "stars": 91,
+      "stars": 92,
       "description": "Awesome Agent Skills collection list, papers, tools, projects, and resources"
+    },
+    {
+      "repo": "mira-ai-lab/awesome-mas-life",
+      "category": "papers",
+      "tags": [
+        "multi-agent"
+      ],
+      "stars": 91,
+      "description": "A Survey of Multi-agent Collaboration, Attribution and Evolution"
     },
     {
       "repo": "LuckyGirl-XU/Awesome-Agent-Dynamic-Graphs",
@@ -1981,13 +1981,13 @@
       "description": "A survey and research collection on self-evolving agents as dynamic graph transformation: memory, tools, workflows, multi-agent systems, and graph learning."
     },
     {
-      "repo": "mira-ai-lab/awesome-mas-life",
+      "repo": "IBM/awesome-agentic-workflow-optimization",
       "category": "papers",
       "tags": [
-        "multi-agent"
+        "research"
       ],
       "stars": 90,
-      "description": "A Survey of Multi-agent Collaboration, Attribution and Evolution"
+      "description": "Survey paper: From Static Templates to Dynamic Runtime Graphs: A Survey of Workflow Optimization for LLM Agents."
     },
     {
       "repo": "zjlrock777/Awesome-LLM-Agents-Scientific-Discovery",
@@ -2034,7 +2034,7 @@
         "research",
         "security"
       ],
-      "stars": 72,
+      "stars": 73,
       "description": "A curated list of 150+ papers and resources on Agentic Security. Based on the survey covering the transition from passive LLMs to autonomous agents, structured around three pillars: Applications (Red/Blue Teaming), Threats (Injection, Poisoning), and Defenses (Guardrails, Verification)."
     },
     {
@@ -2079,6 +2079,16 @@
       "description": "🔍 Awesome Agentic Search is a curated list of papers, tools, and resources on agentic search—where AI agents plan, search, and reason to answer complex questions. Explore the latest research, benchmarks, and industry solutions for next-gen search-enhanced AI! 🤖✨"
     },
     {
+      "repo": "ishwarjha/claude-marketing-research-skill",
+      "category": "papers",
+      "tags": [
+        "research",
+        "skills"
+      ],
+      "stars": 65,
+      "description": "An awesome Claude skill for structured marketing research system. Covers competitor analysis, avatar profiling, positioning, value propositions, and mental models."
+    },
+    {
       "repo": "OpenDataBox/awesome-agent-memory",
       "category": "papers",
       "tags": [
@@ -2088,14 +2098,15 @@
       "description": "Paper List of Agent Memory Systems along Four Axes"
     },
     {
-      "repo": "ishwarjha/claude-marketing-research-skill",
+      "repo": "brycewang-stanford/lit-review-agent-tools",
       "category": "papers",
       "tags": [
+        "mcp",
         "research",
         "skills"
       ],
-      "stars": 64,
-      "description": "An awesome Claude skill for structured marketing research system. Covers competitor analysis, avatar profiling, positioning, value propositions, and mental models."
+      "stars": 62,
+      "description": "🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, systematic review). 面向智能体文献综述的最强工具大全。"
     },
     {
       "repo": "WeiChengTseng/awesome-multi-agent",
@@ -2106,17 +2117,6 @@
       ],
       "stars": 61,
       "description": "A curated list of awesome multi-agent learning papers"
-    },
-    {
-      "repo": "brycewang-stanford/lit-review-agent-tools",
-      "category": "papers",
-      "tags": [
-        "mcp",
-        "research",
-        "skills"
-      ],
-      "stars": 61,
-      "description": "🤖 The strongest curated list of open-source AI-agent tools for literature review — 70+ tools across 11 categories (Claude Code skills, deep research, MCP servers, PDF parsing, systematic review). 面向智能体文献综述的最强工具大全。"
     },
     {
       "repo": "instadeepai/awesome-marl",
@@ -2225,6 +2225,15 @@
       "description": "A curated reading list of large-language-model RL papers, organized by four research directions: Reasoning RL, Agentic RL, OPD (Off-Policy / On-Policy Distillation / Drift), and Multi-Agent*"
     },
     {
+      "repo": "kissshhot/Awesome-OPD",
+      "category": "papers",
+      "tags": [
+        "research"
+      ],
+      "stars": 27,
+      "description": "A curated paper list on On-Policy Distillation (OPD) & On-Policy Self-Distillation (OPSD) for LLMs — student rollouts + teacher feedback, covering white-box/black-box methods, OPD-RL hybrids, agentic & multimodal applications, and industrial multi-teacher recipes."
+    },
+    {
       "repo": "tfatykhov/awesome-agent-memory",
       "category": "papers",
       "tags": [
@@ -2232,15 +2241,6 @@
       ],
       "stars": 26,
       "description": "Curated research on memory systems for LLM agents"
-    },
-    {
-      "repo": "kissshhot/Awesome-OPD",
-      "category": "papers",
-      "tags": [
-        "research"
-      ],
-      "stars": 26,
-      "description": "A curated paper list on On-Policy Distillation (OPD) & On-Policy Self-Distillation (OPSD) for LLMs — student rollouts + teacher feedback, covering white-box/black-box methods, OPD-RL hybrids, agentic & multimodal applications, and industrial multi-teacher recipes."
     },
     {
       "repo": "DataArcTech/Awesome-Agent-Skill-Papers",
@@ -2339,7 +2339,7 @@
         "security",
         "skills"
       ],
-      "stars": 14,
+      "stars": 15,
       "description": "Beyond Environment and User Inputs: A Comprehensive Survey of Skill-Oriented Security in Agentic AI"
     },
     {
@@ -2362,7 +2362,7 @@
       "tags": [
         "research"
       ],
-      "stars": 12,
+      "stars": 13,
       "description": "Towards In-Parameter Memory Augmentation for Large Language Models. A survey paper."
     },
     {
@@ -2374,7 +2374,7 @@
         "research",
         "skills"
       ],
-      "stars": 11,
+      "stars": 12,
       "description": "A curated list of skills, plugins, tools, integrations, and resources for Hermes Agent by Nous Research"
     },
     {
@@ -2830,6 +2830,15 @@
       ],
       "stars": 2,
       "description": "Database and data-system foundations for multi-agent collaboration: a topic guide and paper list organized by the ACDS architecture."
+    },
+    {
+      "repo": "xiaohuiyan/awesome-experience-driven-agents",
+      "category": "papers",
+      "tags": [
+        "skills"
+      ],
+      "stars": 2,
+      "description": "A curated list of LLM agents that learn from their own trajectories: formation, organization, utilization, and maintenance of agent experience. Companion to the survey \"From Trajectories to Experience\"."
     },
     {
       "repo": "DeeeFOX/awesome-agent-search",
@@ -3347,7 +3356,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 80479,
+      "stars": 80775,
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows"
     },
     {
@@ -3359,7 +3368,7 @@
         "slash-commands",
         "orchestrators"
       ],
-      "stars": 58955,
+      "stars": 59152,
       "description": "A curated list of awesome skills, hooks, slash-commands, agent orchestrators, applications, and plugins for Claude Code by Anthropic"
     },
     {
@@ -3368,7 +3377,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 54026,
+      "stars": 54065,
       "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞"
     },
     {
@@ -3379,7 +3388,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 50464,
+      "stars": 50667,
       "description": "Installable GitHub library of 1,900+ agentic skills for Claude Code, Cursor, Codex CLI, Autohand Code, Gemini CLI, Antigravity, and more. Includes specialized plugins, installer CLI, bundles, workflows, and official/community skill collections."
     },
     {
@@ -3392,7 +3401,7 @@
         "cursor",
         "codex"
       ],
-      "stars": 50459,
+      "stars": 50663,
       "description": "Installable GitHub library of 1,400+ agentic skills for Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity, and more. Includes installer CLI, bundles, workflows, and official/community skill collections."
     },
     {
@@ -3404,7 +3413,7 @@
         "agents",
         "configs"
       ],
-      "stars": 41644,
+      "stars": 41733,
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot."
     },
     {
@@ -3417,7 +3426,7 @@
         "gemini-cli",
         "cursor"
       ],
-      "stars": 37600,
+      "stars": 37694,
       "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more."
     },
     {
@@ -3427,7 +3436,7 @@
         "coding",
         "skills"
       ],
-      "stars": 11803,
+      "stars": 12642,
       "description": "Game-development Agent Skills for AI coding agents: install once and a master router loads the right skill for your engine and task. 66 original, version-pinned skills (plus a master router) in the portable SKILL.md format that runs across Claude Code, Cursor, Codex, Copilot, Gemini CLI and more, for Godot, Unity, Unreal, web and beyond."
     },
     {
@@ -3436,7 +3445,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 9335,
+      "stars": 9357,
       "description": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming."
     },
     {
@@ -3448,7 +3457,7 @@
         "directories",
         "23k-skills"
       ],
-      "stars": 6441,
+      "stars": 6451,
       "description": "Tutorials, Guides and Agent Skills Directories"
     },
     {
@@ -3460,7 +3469,7 @@
         "claude",
         "perplexity"
       ],
-      "stars": 6310,
+      "stars": 6320,
       "description": "🧠 Curated collection of system prompts for top AI tools. Perfect for AI agent builders and prompt engineers. Incuding: ChatGPT, Claude, Perplexity, Manus, Claude-Code, Loveable, v0, Grok, same new, windsurf, notion, and MetaAI. "
     },
     {
@@ -3472,7 +3481,7 @@
         "quickstart",
         "toolkit"
       ],
-      "stars": 5235,
+      "stars": 5238,
       "description": "Agent Skills 终极指南：快速入门、资源推荐、精选技能与实用工具 ｜The Ultimate Guide to Agent Skills: QuickStart, Resources, Features&Toolkit"
     },
     {
@@ -3483,7 +3492,7 @@
         "persona",
         "methodology"
       ],
-      "stars": 4765,
+      "stars": 4772,
       "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives"
     },
     {
@@ -3492,7 +3501,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 3819,
+      "stars": 3855,
       "description": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools"
     },
     {
@@ -3503,7 +3512,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 3733,
+      "stars": 3743,
       "description": "A practical Claude Code guide with clear mental models and copy-paste examples — setup, prompt engineering, slash commands, skills, hooks, subagents, agent teams, and MCP servers. Beginner path to power-user depth. Featured in Awesome Claude Code."
     },
     {
@@ -3512,7 +3521,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 3403,
+      "stars": 3409,
       "description": "A curated list of resources dedicated to open source GitHub repositories related to ChatGPT, OpenAI API, and Codex. Searchable via Claude Code skills."
     },
     {
@@ -3521,7 +3530,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 3202,
+      "stars": 3203,
       "description": "Some awesome prompts for Jules Agent"
     },
     {
@@ -3530,7 +3539,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 3148,
+      "stars": 3151,
       "description": "A collection of Awesome Finance Agent Skills for free and easy to start | 一系列开源免费的金融分析Agent Skills"
     },
     {
@@ -3539,7 +3548,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 2930,
+      "stars": 3040,
       "description": "AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts"
     },
     {
@@ -3549,7 +3558,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 2877,
+      "stars": 2880,
       "description": "The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP configs, 26 companion apps, 52 ecosystem entries, and more."
     },
     {
@@ -3558,7 +3567,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 2718,
+      "stars": 2814,
       "description": "Helping AI Agent become an awesome practical hacker!"
     },
     {
@@ -3567,7 +3576,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 2252,
+      "stars": 2253,
       "description": "Awesome resources for in-context learning and prompt engineering: Mastery of the LLMs such as ChatGPT, GPT-3, and FlanT5, with up-to-date and cutting-edge updates. "
     },
     {
@@ -3588,7 +3597,7 @@
         "llm",
         "cross-platform"
       ],
-      "stars": 1886,
+      "stars": 1892,
       "description": "A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents"
     },
     {
@@ -3597,8 +3606,17 @@
       "tags": [
         "skills"
       ],
-      "stars": 1583,
+      "stars": 1622,
       "description": "don't reverse engineer smth twice. 12,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill, refreshed nightly."
+    },
+    {
+      "repo": "brycewang-stanford/Awesome-Journal-Skills",
+      "category": "skills",
+      "tags": [
+        "skills"
+      ],
+      "stars": 1497,
+      "description": "A curated index of journal-specific Claude Code agent skill packs for social-science manuscripts. AER, 管理世界, 经济研究, and more. zh-CN/en docs."
     },
     {
       "repo": "SamurAIGPT/awesome-openclaw",
@@ -3607,17 +3625,8 @@
         "mcp",
         "skills"
       ],
-      "stars": 1491,
+      "stars": 1496,
       "description": "A curated list of OpenClaw resources, tools, skills, tutorials & articles. OpenClaw (formerly Moltbot / Clawdbot) — open-source self-hosted AI agent for WhatsApp, Telegram, Discord & 50+ integrations."
-    },
-    {
-      "repo": "brycewang-stanford/Awesome-Journal-Skills",
-      "category": "skills",
-      "tags": [
-        "skills"
-      ],
-      "stars": 1467,
-      "description": "A curated index of journal-specific Claude Code agent skill packs for social-science manuscripts. AER, 管理世界, 经济研究, and more. zh-CN/en docs."
     },
     {
       "repo": "momozi1996/awesome-ai-persona-skills",
@@ -3626,7 +3635,7 @@
         "multi-agent",
         "skills"
       ],
-      "stars": 1150,
+      "stars": 1156,
       "description": "全网最全的、持续更新的、最火爆的 100+ 人格 蒸馏skills 合集｜ 多agent系统 ｜名人/导演/天涯大神/古籍/二次元/职场/情感全品类"
     },
     {
@@ -3636,7 +3645,7 @@
         "coding",
         "skills"
       ],
-      "stars": 1095,
+      "stars": 1094,
       "description": "Awesome list of add-ons, hooks, tools, skills, and resources for the pi coding agent (pi-mono)."
     },
     {
@@ -3645,7 +3654,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 1033,
+      "stars": 1036,
       "description": "A curated list of resources dedicated to Python libraries, LLMs, dictionaries, and corpora of NLP for Japanese. Includes a Claude Code plugin with skills to search resources."
     },
     {
@@ -3654,7 +3663,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 1020,
+      "stars": 1023,
       "description": "Awesome Claude Code plugins — a curated list of slash commands, subagents, MCP servers, and hooks for Claude Code"
     },
     {
@@ -3663,7 +3672,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 1011,
+      "stars": 1015,
       "description": "A collection of standardized Agent Skills to teach GitHub Copilot, Claude, Gemini and Cursor about modern Android development (Kotlin, Jetpack Compose, etc.)."
     },
     {
@@ -3672,7 +3681,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 983,
+      "stars": 990,
       "description": "A curated list of awesome Agent Skills for automating legal work"
     },
     {
@@ -3691,7 +3700,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 897,
+      "stars": 905,
       "description": "让 AI agent成为你的小说创作搭档。从世界观搭建到角色塑造，从章节规划到正文写作，一步步陪你完成整部小说。"
     },
     {
@@ -3700,7 +3709,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 806,
+      "stars": 807,
       "description": "The ultimate collection of Awesome Gemini Prompts, use cases, and examples. Curated from X (Twitter), Reddit, and top prompt engineers. Includes prompts for coding, agents, design, and productivity using Google Gemini 1.5 Pro and Ultra."
     },
     {
@@ -3718,7 +3727,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 699,
+      "stars": 702,
       "description": "The definitive resource for Agent Skills - modular capabilities revolutionizing AI agent architecture"
     },
     {
@@ -3727,7 +3736,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 688,
+      "stars": 687,
       "description": "An awesome collection of Jev use cases, workflows, and agent skills."
     },
     {
@@ -3755,7 +3764,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 600,
+      "stars": 602,
       "description": "✨ A curated list of awesome GitHub instructions, prompt, skills, MCPs and agent markdown files for enhancing your GitHub Copilot AI experience."
     },
     {
@@ -3766,7 +3775,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 589,
+      "stars": 593,
       "description": "Curated list of 150+ tools, skills, subagents & plugins for OpenAI Codex CLI"
     },
     {
@@ -3775,17 +3784,8 @@
       "tags": [
         "skills"
       ],
-      "stars": 516,
+      "stars": 522,
       "description": "Awesome list of 女娲.skill — 用女娲蒸馏的人物思维框架合集 | Distilled human thinking frameworks for Agent Skills"
-    },
-    {
-      "repo": "gongnyang/awesome-ai-motion",
-      "category": "skills",
-      "tags": [
-        "skills"
-      ],
-      "stars": 388,
-      "description": "637 motion techniques for AI video, infographics and scroll decks — rendered clips, recipes, routes and an agent skill (ko/en)"
     },
     {
       "repo": "liyupi/awesome-vibe-coding-websites",
@@ -3794,8 +3794,17 @@
         "coding",
         "skills"
       ],
-      "stars": 377,
+      "stars": 411,
       "description": "Vibe coding website templates: 270+ original websites and 550+ live demos built by AI coding agents (Claude, GPT, Gemini, Grok, Kimi, GLM, DeepSeek). Each has the exact prompt and DESIGN.md — paste into Claude Code, Cursor or Codex to build landing pages, SaaS sites, portfolios, stores, dashboards and 3D games. Updated with every new model."
+    },
+    {
+      "repo": "gongnyang/awesome-ai-motion",
+      "category": "skills",
+      "tags": [
+        "skills"
+      ],
+      "stars": 395,
+      "description": "637 motion techniques for AI video, infographics and scroll decks — rendered clips, recipes, routes and an agent skill (ko/en)"
     },
     {
       "repo": "futantan/agent-skills.md",
@@ -3803,7 +3812,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 365,
+      "stars": 374,
       "description": "Find awesome Agent Skills"
     },
     {
@@ -3813,7 +3822,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 343,
+      "stars": 354,
       "description": "自媒体运营 Skill（技能包）精选：小红书、抖音、公众号、视频号、B 站、X、YouTube、TikTok、LinkedIn 的选题、写稿、配图、发布和数据，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for social media: Xiaohongshu (RedNote), Douyin, WeChat, X, YouTube, TikTok and LinkedIn"
     },
     {
@@ -3822,7 +3831,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 328,
+      "stars": 333,
       "description": "A curated guide to the Herdr ecosystem: tools, workflows, configs, clients, skills, and integrations."
     },
     {
@@ -3831,7 +3840,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 325,
+      "stars": 329,
       "description": "Awesome QA Skills — a bilingual (zh/en) AI testing Agent Skills library for Codex, Cursor, Claude Code, Kiro, OpenCode, and Trae. Ships 4 testing workflows and 25 testing-type skills (58 skill folders with language parity): independently installable, composable, and eval-ready with skill-up. Covers requirements, strategy, cases, API/performance/sec"
     },
     {
@@ -3851,7 +3860,7 @@
         "coding",
         "skills"
       ],
-      "stars": 305,
+      "stars": 308,
       "description": "Community collection of Apify agent skills for AI coding assistants"
     },
     {
@@ -3869,17 +3878,8 @@
       "tags": [
         "skills"
       ],
-      "stars": 277,
+      "stars": 278,
       "description": "100+ curated Seedance 2.5 prompts with real video previews, plus an installable Agent Skill that optimizes prompts, creates storyboards, and generates videos via Seedance models."
-    },
-    {
-      "repo": "finfin/awesome-frontend-skills",
-      "category": "skills",
-      "tags": [
-        "skills"
-      ],
-      "stars": 264,
-      "description": "A curated list of frontend Agent Skills installable via npx skills add"
     },
     {
       "repo": "seb1n/awesome-ai-agent-skills",
@@ -3887,8 +3887,17 @@
       "tags": [
         "skills"
       ],
-      "stars": 262,
+      "stars": 266,
       "description": "90+ universal, self-contained skills that make any AI agent better at real-world tasks. Not a link directory — every skill is a complete, ready-to-use instruction set."
+    },
+    {
+      "repo": "finfin/awesome-frontend-skills",
+      "category": "skills",
+      "tags": [
+        "skills"
+      ],
+      "stars": 265,
+      "description": "A curated list of frontend Agent Skills installable via npx skills add"
     },
     {
       "repo": "Mizoreww/awesome-claude-code-config",
@@ -3915,7 +3924,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 193,
+      "stars": 194,
       "description": "A curated collection of skills for Claude Code and other AI agents | 精选的 Claude Code 和其他 AI 智能体技能集合"
     },
     {
@@ -3925,7 +3934,7 @@
         "coding",
         "skills"
       ],
-      "stars": 187,
+      "stars": 188,
       "description": "A comprehensive knowledge base for Huawei Ascend NPU development, structured as distributed Agent Skills. https://ascend-ai-coding.github.io/awesome-ascend-skills/"
     },
     {
@@ -3935,7 +3944,7 @@
         "coding",
         "skills"
       ],
-      "stars": 162,
+      "stars": 165,
       "description": "😎 Awesome Pi - A curated list of Pi Coding Agent extensions, themes, skills, prompt templates, and community resources."
     },
     {
@@ -3945,7 +3954,7 @@
         "coding",
         "skills"
       ],
-      "stars": 162,
+      "stars": 165,
       "description": "😎 Awesome Pi - A curated list of Pi Coding Agent extensions, themes, skills, prompt templates, and community resources."
     },
     {
@@ -3954,7 +3963,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 157,
+      "stars": 158,
       "description": ""
     },
     {
@@ -3963,7 +3972,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 146,
+      "stars": 149,
       "description": "Agent-agnostic PPT design skills for creating high-end, editable presentation styles."
     },
     {
@@ -3973,7 +3982,7 @@
         "coding",
         "skills"
       ],
-      "stars": 142,
+      "stars": 146,
       "description": "A curated list of awesome Skills, resources, and tools for customizing coding agent workflows."
     },
     {
@@ -3983,7 +3992,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 138,
+      "stars": 139,
       "description": "A curated list of awesome genomics and bioinformatics agentic skills, MCPs and benchmarks for Claude Code, Copilot, Codex, Cursor, Gemini CLI, etc"
     },
     {
@@ -3992,7 +4001,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 133,
+      "stars": 134,
       "description": "An agent skill for Blender character creation and repair, with nine-view references, face and hair workflows, and visual validation."
     },
     {
@@ -4014,7 +4023,7 @@
         "frameworks",
         "skills"
       ],
-      "stars": 123,
+      "stars": 124,
       "description": "Curated list of Agent Skills for AI coding agents like Claude Code, Codex and Cursor."
     },
     {
@@ -4054,7 +4063,7 @@
         "coding",
         "skills"
       ],
-      "stars": 100,
+      "stars": 101,
       "description": "A curated list of Agent Skills, resources, and tools for AI coding agents like Claude Code, Codex, Gemini CLI, GitHub Copilot, and more."
     },
     {
@@ -4089,17 +4098,8 @@
         "mcp",
         "skills"
       ],
-      "stars": 87,
+      "stars": 90,
       "description": "DeepSeek Harness (DSH) 插件精选目录 — 14 类 280+ 个社区插件，覆盖 MCP / Skill / TUI / 多 Agent / 上下文记忆 / UI 皮肤，点链接直达仓库。Curated directory of dsh plugins for DeepSeek Harness."
-    },
-    {
-      "repo": "aiagentslibrary/awesome-gemini-spark-skills",
-      "category": "skills",
-      "tags": [
-        "skills"
-      ],
-      "stars": 84,
-      "description": "Free Gemini Spark skills library with reusable Google Workspace AI agent workflows for Gmail, Calendar, Drive, Docs, Sheets, Slides, YouTube, Maps and business automation."
     },
     {
       "repo": "harrisliangsu/ai-agent-engineer-handbook",
@@ -4109,8 +4109,17 @@
         "harness",
         "mcp"
       ],
-      "stars": 84,
+      "stars": 86,
       "description": "AI Agent / LLM 应用工程师面试与学习手册 | Prompt→Context→Agent→Harness + real JD teardown + 92 interview Q&As (CN)"
+    },
+    {
+      "repo": "aiagentslibrary/awesome-gemini-spark-skills",
+      "category": "skills",
+      "tags": [
+        "skills"
+      ],
+      "stars": 84,
+      "description": "Free Gemini Spark skills library with reusable Google Workspace AI agent workflows for Gmail, Calendar, Drive, Docs, Sheets, Slides, YouTube, Maps and business automation."
     },
     {
       "repo": "ChuckSRQ/awesome-hermes-skills",
@@ -4178,7 +4187,7 @@
         "coding",
         "harness"
       ],
-      "stars": 61,
+      "stars": 62,
       "description": "Loop Engineering: a curated field guide to designing recurring AI agent and coding-agent loops — patterns, loop contracts, runnable examples, and resources above prompt, context, and harness engineering."
     },
     {
@@ -4254,7 +4263,7 @@
         "coding",
         "skills"
       ],
-      "stars": 39,
+      "stars": 40,
       "description": "面向 AI 编程 Agent 的开源形式验证技能库，聚焦 FPV、SVA、证明优化、TCL 脚本与可扩展的形式验证工作流。Open-source formal verification skills for AI coding agents, focused on FPV, SVA, proof optimization, TCL scripting, and scalable verification workflows."
     },
     {
@@ -4315,6 +4324,16 @@
       "description": "MCP server providing 100+ AI agent skills from Anthropic, Vercel, Trail of Bits, Hugging Face & more. Works with Claude, GitHub Copilot, and any MCP client."
     },
     {
+      "repo": "DonkeyKing01/tasteful-ui-skill",
+      "category": "skills",
+      "tags": [
+        "coding",
+        "skills"
+      ],
+      "stars": 28,
+      "description": "A taste-first UI design skill for coding agents: explore visual direction through references, translate taste into executable design docs, and keep implementation grounded in real project context. Inspired by Claude Design, awesome-design-md, and Google design.md."
+    },
+    {
       "repo": "charlieviettq/awesome-agent-skill",
       "category": "skills",
       "tags": [
@@ -4323,16 +4342,6 @@
       ],
       "stars": 27,
       "description": "Curated skill pack for LLM agents in engineer and science workflow (Cursor & Claude ready)."
-    },
-    {
-      "repo": "DonkeyKing01/tasteful-ui-skill",
-      "category": "skills",
-      "tags": [
-        "coding",
-        "skills"
-      ],
-      "stars": 27,
-      "description": "A taste-first UI design skill for coding agents: explore visual direction through references, translate taste into executable design docs, and keep implementation grounded in real project context. Inspired by Claude Design, awesome-design-md, and Google design.md."
     },
     {
       "repo": "Unknown-333/awesome-data-engineering-skills",
@@ -4633,17 +4642,6 @@
       "description": "A curated list of SKILL.md skills, tools, and resources for AI coding agents"
     },
     {
-      "repo": "6missedcalls/awesome-agent-skills",
-      "category": "skills",
-      "tags": [
-        "coding",
-        "mcp",
-        "skills"
-      ],
-      "stars": 3,
-      "description": "A curated list of open-source agent skills that give AI coding agents real-world superpowers — finance, video, presentations, meetings, ERP, and web protocols. Works with Claude Code, Codex, and OpenClaw."
-    },
-    {
       "repo": "yejiming/web3-awesome-skills",
       "category": "skills",
       "tags": [
@@ -4652,6 +4650,17 @@
       ],
       "stars": 3,
       "description": "A curated registry of Web3 and AI-native skills, covering exchanges, DeFi, analytics, wallets, MCP tooling, and agent workflows in one repository."
+    },
+    {
+      "repo": "6missedcalls/awesome-agent-skills",
+      "category": "skills",
+      "tags": [
+        "coding",
+        "mcp",
+        "skills"
+      ],
+      "stars": 2,
+      "description": "A curated list of open-source agent skills that give AI coding agents real-world superpowers — finance, video, presentations, meetings, ERP, and web protocols. Works with Claude Code, Codex, and OpenClaw."
     },
     {
       "repo": "unexplained-familyephedraceae871/openclaw-skill",
@@ -4930,7 +4939,7 @@
         "rag",
         "runnable"
       ],
-      "stars": 145984,
+      "stars": 146489,
       "description": "100+ AI Agent & RAG apps you can actually run — clone, customize, ship."
     },
     {
@@ -4941,7 +4950,7 @@
         "infrastructure",
         "llm-agnostic"
       ],
-      "stars": 17629,
+      "stars": 17851,
       "description": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems."
     },
     {
@@ -4952,7 +4961,7 @@
         "rag",
         "workflows"
       ],
-      "stars": 17186,
+      "stars": 17244,
       "description": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases"
     },
     {
@@ -4961,7 +4970,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 6639,
+      "stars": 6669,
       "description": "A curated list of Artificial Intelligence Top Tools"
     },
     {
@@ -4970,7 +4979,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 6390,
+      "stars": 6397,
       "description": "Collection of AI-related utilities. Welcome to submit pull requests /收藏AI相关的实用工具，欢迎提交pull requests"
     },
     {
@@ -4979,7 +4988,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 5850,
+      "stars": 5851,
       "description": "Awesome MCP Servers - A curated list of Model Context Protocol servers"
     },
     {
@@ -4989,7 +4998,7 @@
         "harness",
         "mcp"
       ],
-      "stars": 5255,
+      "stars": 5281,
       "description": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration."
     },
     {
@@ -5000,7 +5009,7 @@
         "agentic",
         "design"
       ],
-      "stars": 5093,
+      "stars": 5097,
       "description": "A curated catalogue of awesome agentic AI patterns"
     },
     {
@@ -5009,7 +5018,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 4765,
+      "stars": 4772,
       "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives"
     },
     {
@@ -5018,7 +5027,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 4765,
+      "stars": 4772,
       "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives"
     },
     {
@@ -5027,7 +5036,16 @@
       "tags": [
         "skills"
       ],
-      "stars": 4765,
+      "stars": 4772,
+      "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives"
+    },
+    {
+      "repo": "ftyguybiuiunhiuhniuu/fase",
+      "category": "tools",
+      "tags": [
+        "skills"
+      ],
+      "stars": 4772,
       "description": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives"
     },
     {
@@ -5036,7 +5054,7 @@
       "tags": [
         "chinese"
       ],
-      "stars": 4459,
+      "stars": 4461,
       "description": "🇨🇳 OpenClaw中文用例大全 | 50个真实场景 | 国内特色 + 海外案例的国内适配 | 自动化办公·内容创作·运维·AI助理·知识管理 | 新手友好 "
     },
     {
@@ -5046,7 +5064,7 @@
         "mcp",
         "multi-agent"
       ],
-      "stars": 4083,
+      "stars": 4095,
       "description": "162 production-ready AI agent templates for OpenClaw. SOUL.md configs across 19 categories. Submit yours!"
     },
     {
@@ -5055,17 +5073,8 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 3826,
+      "stars": 3828,
       "description": "2026 年最新的免费编程资源大全，持续更新！🔥 覆盖各种语言和方向（Java / Python / C++ / JavaScript / TypeScript / Golang / 前端 / 后端 / AI大模型应用开发 / AI Agent开发等）的学习路线、零基础入门教程、项目实战教程、经典编程书籍、面试题合集、求职经验分享、简历模板、开源项目推荐、开发工具推荐、实用技术资源等，对程序员和计算机专业学生非常有帮助！⭐️ 学编程，先收藏这个仓库！"
-    },
-    {
-      "repo": "filipecalegario/awesome-generative-ai",
-      "category": "tools",
-      "tags": [
-        "auto-discovered"
-      ],
-      "stars": 3581,
-      "description": "A curated list of Generative AI tools, works, models, and references"
     },
     {
       "repo": "ai-boost/awesome-image-video-prompts",
@@ -5073,8 +5082,17 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 3544,
+      "stars": 3646,
       "description": "Copy-ready prompts for the leading AI video and image models, each with its real output and source. Plus agent recipes for editing video."
+    },
+    {
+      "repo": "filipecalegario/awesome-generative-ai",
+      "category": "tools",
+      "tags": [
+        "auto-discovered"
+      ],
+      "stars": 3582,
+      "description": "A curated list of Generative AI tools, works, models, and references"
     },
     {
       "repo": "slavakurilyak/awesome-ai-agents",
@@ -5082,7 +5100,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 2968,
+      "stars": 2992,
       "description": "Awesome list of 300+ agentic AI resources"
     },
     {
@@ -5091,7 +5109,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 2878,
+      "stars": 2884,
       "description": "Curated SEO, GEO & AI Search resources — technical SEO, agent discoverability, analytics, and traffic monetization."
     },
     {
@@ -5101,7 +5119,7 @@
         "coding",
         "multi-agent"
       ],
-      "stars": 2503,
+      "stars": 2516,
       "description": "List of agent orchestrators"
     },
     {
@@ -5110,7 +5128,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 2268,
+      "stars": 2269,
       "description": "🧩 MCP Gateway - A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes. Features Docker deployment and management UI, requiring no infrastructure modifications."
     },
     {
@@ -5119,7 +5137,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 2042,
+      "stars": 2047,
       "description": "An index of the LangChain + LangGraph ecosystem: concepts, projects, tools, templates, and guides for LLM & multi-agent apps."
     },
     {
@@ -5128,7 +5146,7 @@
       "tags": [
         "harness"
       ],
-      "stars": 1989,
+      "stars": 1995,
       "description": "An awesome list of Agent Harness engineering resources, including GitHub projects, tools, benchmarks, and practical guides."
     },
     {
@@ -5137,7 +5155,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 1969,
+      "stars": 1975,
       "description": "为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀"
     },
     {
@@ -5146,7 +5164,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 1905,
+      "stars": 1907,
       "description": "Awesome List for Agentic RL"
     },
     {
@@ -5155,17 +5173,8 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 1624,
+      "stars": 1633,
       "description": "🚀 The definitive roadmap to becoming a Forward Deployment Engineer (FDE). Master AI Agents, Enterprise Data Architecture, and Strategic Consulting. Bridging the gap between HQ and the field. Inspired by the \"Delta\" role at Palantir, OpenAI, and Scale AI."
-    },
-    {
-      "repo": "taielab/awesome-hacking-lists",
-      "category": "tools",
-      "tags": [
-        "mcp"
-      ],
-      "stars": 1408,
-      "description": "A curated collection of top-tier penetration testing tools and productivity utilities across multiple domains. Join us to explore, contribute, and enhance your hacking toolkit!"
     },
     {
       "repo": "0xsline/awesome-deepseek-harness",
@@ -5175,8 +5184,17 @@
         "harness",
         "mcp"
       ],
-      "stars": 1408,
+      "stars": 1414,
       "description": "DeepSeek Harness (DSH) ecosystem: curated plugins, tools, and infrastructure from dsh-external/hub and the public dsh-plugin topic."
+    },
+    {
+      "repo": "taielab/awesome-hacking-lists",
+      "category": "tools",
+      "tags": [
+        "mcp"
+      ],
+      "stars": 1411,
+      "description": "A curated collection of top-tier penetration testing tools and productivity utilities across multiple domains. Join us to explore, contribute, and enhance your hacking toolkit!"
     },
     {
       "repo": "IAAR-Shanghai/Awesome-AI-Memory",
@@ -5184,7 +5202,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 1329,
+      "stars": 1331,
       "description": "Awesome AI Memory | LLM Memory | A curated knowledge base on AI memory for LLMs and agents, covering long-term memory, reasoning, retrieval, and memory-native system design.  Awesome-AI-Memory 是一个 集中式、持续更新的 AI 记忆知识库，系统性整理了与 大模型记忆（LLM Memory）与智能体记忆（Agent Memory） 相关的前沿研究、工程框架、系统设计、评测基准与真实应用实践。"
     },
     {
@@ -5193,7 +5211,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 1292,
+      "stars": 1293,
       "description": "Latest Advances on Agentic AI & AI Agents for Healthcare"
     },
     {
@@ -5202,7 +5220,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 1279,
+      "stars": 1280,
       "description": "A collection of autonomous agents 🤖️ powered by LLM."
     },
     {
@@ -5211,17 +5229,8 @@
       "tags": [
         "harness"
       ],
-      "stars": 1256,
+      "stars": 1261,
       "description": "Curated architecture notes and system reviews of modern AI agents."
-    },
-    {
-      "repo": "Anil-matcha/awesome-agent-apis",
-      "category": "tools",
-      "tags": [
-        "auto-discovered"
-      ],
-      "stars": 1072,
-      "description": "660+ muapi-hosted generative-media models plus community-submitted third-party API tools (SEO, enrichment, social, scraping) — one YAML file per entry, browsable by capability."
     },
     {
       "repo": "maxbogo/awesome-ai-tools-for-ui",
@@ -5231,17 +5240,17 @@
         "mcp",
         "skills"
       ],
-      "stars": 1067,
+      "stars": 1074,
       "description": "Curated list of awesome AI tools to build beautiful UI/UX."
     },
     {
-      "repo": "benchflow-ai/awesome-evals",
+      "repo": "Anil-matcha/awesome-agent-apis",
       "category": "tools",
       "tags": [
         "auto-discovered"
       ],
-      "stars": 1052,
-      "description": "A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow."
+      "stars": 1074,
+      "description": "660+ muapi-hosted generative-media models plus community-submitted third-party API tools (SEO, enrichment, social, scraping) — one YAML file per entry, browsable by capability."
     },
     {
       "repo": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
@@ -5249,8 +5258,17 @@
       "tags": [
         "skills"
       ],
-      "stars": 1047,
+      "stars": 1069,
       "description": "A three.js agent skills for producing awesome graphics for scenes and games"
+    },
+    {
+      "repo": "benchflow-ai/awesome-evals",
+      "category": "tools",
+      "tags": [
+        "auto-discovered"
+      ],
+      "stars": 1054,
+      "description": "A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow."
     },
     {
       "repo": "rohitg00/awesome-devops-mcp-servers",
@@ -5267,7 +5285,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 897,
+      "stars": 905,
       "description": "让 AI agent成为你的小说创作搭档。从世界观搭建到角色塑造，从章节规划到正文写作，一步步陪你完成整部小说。"
     },
     {
@@ -5276,7 +5294,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 805,
+      "stars": 815,
       "description": "A curated list of Prediction Market Tools - AI Agents, Analytics, APIs, Dashboards, Copy Trading, Alerting, Tracking and More!!"
     },
     {
@@ -5303,7 +5321,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 787,
+      "stars": 792,
       "description": "A curated list of best ai tools"
     },
     {
@@ -5321,7 +5339,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 676,
+      "stars": 680,
       "description": "A curated list of awesome resources for quantitative investment and trading strategies focusing on artificial intelligence and machine learning applications in finance."
     },
     {
@@ -5330,7 +5348,7 @@
       "tags": [
         "skills"
       ],
-      "stars": 620,
+      "stars": 621,
       "description": "Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations."
     },
     {
@@ -5339,7 +5357,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 592,
+      "stars": 595,
       "description": "A curated solutions to building a self-evolving second brain that helps AI agents understand your personal and team context."
     },
     {
@@ -5348,7 +5366,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 515,
+      "stars": 513,
       "description": "A curated list of awesome AI agents inspired by OpenClaw"
     },
     {
@@ -5379,7 +5397,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 414,
+      "stars": 415,
       "description": "A curated collection of open source fintech libraries and resources."
     },
     {
@@ -5388,7 +5406,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 410,
+      "stars": 412,
       "description": "A curated list of top best AI Related Newsletters and ai agents newsletters"
     },
     {
@@ -5407,71 +5425,8 @@
         "mcp",
         "skills"
       ],
-      "stars": 381,
+      "stars": 380,
       "description": "🦞💰 Curated list of ways to make money with OpenClaw - automations, skills, services, and strategies"
-    },
-    {
-      "repo": "trackersnailgrip/GitHub-Copilot-app",
-      "category": "tools",
-      "tags": [
-        "skills"
-      ],
-      "stars": 371,
-      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
-    },
-    {
-      "repo": "toppatronweave/GitHub-Copilot-app",
-      "category": "tools",
-      "tags": [
-        "skills"
-      ],
-      "stars": 367,
-      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
-    },
-    {
-      "repo": "TrapBladesmith/GitHub-Copilot-app",
-      "category": "tools",
-      "tags": [
-        "skills"
-      ],
-      "stars": 365,
-      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
-    },
-    {
-      "repo": "TarantulaCorrect/GitHub-Copilot-app",
-      "category": "tools",
-      "tags": [
-        "skills"
-      ],
-      "stars": 364,
-      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
-    },
-    {
-      "repo": "TurquoiseConsultant/GitHub-Copilot-app",
-      "category": "tools",
-      "tags": [
-        "skills"
-      ],
-      "stars": 364,
-      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
-    },
-    {
-      "repo": "Trapkrostride/GitHub-Copilot-app",
-      "category": "tools",
-      "tags": [
-        "skills"
-      ],
-      "stars": 361,
-      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
-    },
-    {
-      "repo": "topconstableinlet67/GitHub-Copilot-app",
-      "category": "tools",
-      "tags": [
-        "skills"
-      ],
-      "stars": 361,
-      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
     },
     {
       "repo": "kleneway/awesome-cursor-mpc-server",
@@ -5499,7 +5454,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 271,
+      "stars": 276,
       "description": "亚马逊跨境电商场景下的 Claude / AI Agent Skills 合集（中文优先，聚焦 Amazon 出海 + 1688 供货上游）"
     },
     {
@@ -5511,7 +5466,7 @@
         "multi-agent",
         "skills"
       ],
-      "stars": 245,
+      "stars": 246,
       "description": "A curated list of AI Agent evolution, memory systems, multi-agent architectures, and self-improvement projects. | evomap.ai"
     },
     {
@@ -5521,7 +5476,7 @@
         "chinese",
         "skills"
       ],
-      "stars": 240,
+      "stars": 239,
       "description": "OpenClaw 中文实战库：192 个可复制使用场景，从部署到5分钟上手到完全精通。案例覆盖自动化、内容创作、运营增长与安全使用。"
     },
     {
@@ -5539,7 +5494,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 232,
+      "stars": 234,
       "description": "A curated list of software, simulators, policies, agent tools and coverage for the Pollen Robotics / Hugging Face Microduck robot"
     },
     {
@@ -5570,6 +5525,69 @@
       ],
       "stars": 225,
       "description": "A community curated collection of AI agent failure modes and battle-tested solutions."
+    },
+    {
+      "repo": "trackersnailgrip/GitHub-Copilot-app",
+      "category": "tools",
+      "tags": [
+        "skills"
+      ],
+      "stars": 225,
+      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
+    },
+    {
+      "repo": "toppatronweave/GitHub-Copilot-app",
+      "category": "tools",
+      "tags": [
+        "skills"
+      ],
+      "stars": 220,
+      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
+    },
+    {
+      "repo": "TurquoiseConsultant/GitHub-Copilot-app",
+      "category": "tools",
+      "tags": [
+        "skills"
+      ],
+      "stars": 219,
+      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
+    },
+    {
+      "repo": "TarantulaCorrect/GitHub-Copilot-app",
+      "category": "tools",
+      "tags": [
+        "skills"
+      ],
+      "stars": 217,
+      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
+    },
+    {
+      "repo": "TrapBladesmith/GitHub-Copilot-app",
+      "category": "tools",
+      "tags": [
+        "skills"
+      ],
+      "stars": 216,
+      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
+    },
+    {
+      "repo": "topconstableinlet67/GitHub-Copilot-app",
+      "category": "tools",
+      "tags": [
+        "skills"
+      ],
+      "stars": 215,
+      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
+    },
+    {
+      "repo": "Trapkrostride/GitHub-Copilot-app",
+      "category": "tools",
+      "tags": [
+        "skills"
+      ],
+      "stars": 213,
+      "description": "The GitHub Copilot app is an agent-native desktop experience for finding, running, steering, and landing software work across your GitHub repositories. "
     },
     {
       "repo": "YuanchenBei/Awesome-Graphs-Meet-Agents",
@@ -5605,7 +5623,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 188,
+      "stars": 189,
       "description": "🤖 AI 工程师的成长手册：从基础知识到 RAG、Agent 实战，涵盖学习路径与高频面试题。"
     },
     {
@@ -5632,7 +5650,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 163,
+      "stars": 164,
       "description": "A comprehensive list of top best AI agents directories available online"
     },
     {
@@ -5641,7 +5659,7 @@
       "tags": [
         "frameworks"
       ],
-      "stars": 154,
+      "stars": 156,
       "description": "A curated list of awesome top best AI Agents"
     },
     {
@@ -5670,8 +5688,17 @@
         "mcp",
         "skills"
       ],
-      "stars": 137,
+      "stars": 138,
       "description": "Auto-updated leaderboard of trending claude-skills and AI agent repos, refreshed every 15 minutes"
+    },
+    {
+      "repo": "JosephHampton/awesome-gemini-cli-subagents",
+      "category": "tools",
+      "tags": [
+        "coding"
+      ],
+      "stars": 137,
+      "description": "A curated collection of 51 production-ready subagents for Gemini CLI. Drop them into .gemini/agents/ and let Gemini delegate the right specialist."
     },
     {
       "repo": "Vendredi218/awesome-ai-harness",
@@ -5694,15 +5721,6 @@
       ],
       "stars": 137,
       "description": "The model is the engine; the harness is the car. Curated knowledge on harness engineering — context management, tool design, agent loops, memory, sandboxing, evals. EN/中文"
-    },
-    {
-      "repo": "JosephHampton/awesome-gemini-cli-subagents",
-      "category": "tools",
-      "tags": [
-        "coding"
-      ],
-      "stars": 127,
-      "description": "A curated collection of 51 production-ready subagents for Gemini CLI. Drop them into .gemini/agents/ and let Gemini delegate the right specialist."
     },
     {
       "repo": "usail-hkust/Awesome-Urban-LLM-Agents",
@@ -5738,7 +5756,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 109,
+      "stars": 108,
       "description": "A curated collection of papers and resources on robot-use agents, tool-based robot control, embodied agent runtimes, and self-evolving robotic systems."
     },
     {
@@ -5766,7 +5784,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 102,
+      "stars": 101,
       "description": "A simple yet versatile context engineered for scalable online data collection"
     },
     {
@@ -5776,7 +5794,7 @@
         "coding",
         "mcp"
       ],
-      "stars": 99,
+      "stars": 98,
       "description": "Best Memory Plugins for AI coding agents: Claude Code, Codex, Cursor, OpenCode, Cline and more. Glen, claude-mem, Supermemory, Hindsight, agentmemory, Mem0, Cognee, MemPalace and others ranked on automatic capture vs tool calls, local vs hosted, team sharing, privacy and install steps, plus built-in agent memory compared."
     },
     {
@@ -5795,7 +5813,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 93,
+      "stars": 92,
       "description": "In this repository I will showcase my cool multi agent system projects with Crew AI, and will reference other cool projects on the subject : )"
     },
     {
@@ -5813,7 +5831,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 80,
+      "stars": 81,
       "description": "Runnable LangGraph examples for multi-agent handoff, memory, and async execution patterns."
     },
     {
@@ -5862,6 +5880,16 @@
       "description": "A categorized directory of X accounts covering AI, LLMs, agents, and technology, with original profile bios and follower counts. Available in 7 languages."
     },
     {
+      "repo": "no-fluff/awesome-vibe-coding",
+      "category": "tools",
+      "tags": [
+        "coding",
+        "mcp"
+      ],
+      "stars": 60,
+      "description": "Awesome tools to help you level up—or get started—with vibe coding"
+    },
+    {
       "repo": "arjan/awesome-agent-sandboxes",
       "category": "tools",
       "tags": [
@@ -5880,16 +5908,6 @@
       "description": "Comprehensive survery on LLM Agent Trajectory Analysis: From failure attribution to enhancement"
     },
     {
-      "repo": "no-fluff/awesome-vibe-coding",
-      "category": "tools",
-      "tags": [
-        "coding",
-        "mcp"
-      ],
-      "stars": 59,
-      "description": "Awesome tools to help you level up—or get started—with vibe coding"
-    },
-    {
       "repo": "cubxxw/blog",
       "category": "tools",
       "tags": [
@@ -5897,15 +5915,6 @@
       ],
       "stars": 57,
       "description": "顶级审美的个人博客！！！写一些关于 AI、Agent、技术、产品、营销、一些生活思考，个人成长类的精文"
-    },
-    {
-      "repo": "Salesably/awesome-ai-agents-for-sales",
-      "category": "tools",
-      "tags": [
-        "auto-discovered"
-      ],
-      "stars": 56,
-      "description": "A curated list of AI agents, tools, and resources transforming B2B sales"
     },
     {
       "repo": "zcweah1981/awesome-hermes-agent-zh",
@@ -5918,6 +5927,15 @@
       ],
       "stars": 56,
       "description": "Hermes Agent中文站- 中文实战入口：上手路径、国内落地、OpenClaw 共存迁移、排障参考与可下载方案包。"
+    },
+    {
+      "repo": "Salesably/awesome-ai-agents-for-sales",
+      "category": "tools",
+      "tags": [
+        "auto-discovered"
+      ],
+      "stars": 55,
+      "description": "A curated list of AI agents, tools, and resources transforming B2B sales"
     },
     {
       "repo": "cdavid817/awesome-agent-tutorial",
@@ -5958,15 +5976,6 @@
       "description": "Long-term memory for AI coding agents (Claude Code, Codex, opencode) as a tree of plain files"
     },
     {
-      "repo": "heaven-hm/awesome-reverse-engineered-games",
-      "category": "tools",
-      "tags": [
-        "auto-discovered"
-      ],
-      "stars": 36,
-      "description": "A curated list and comprehensive guide of awesome reverse-engineered, decompiled, and rebuilt games powered by AI models and agentic tools"
-    },
-    {
       "repo": "tayyabimam1/awesome-ai-agent-stack",
       "category": "tools",
       "tags": [
@@ -5974,8 +5983,35 @@
         "mcp",
         "multi-agent"
       ],
-      "stars": 36,
+      "stars": 37,
       "description": "Curated map of 3,000+ open-source AI agent tools: coding agents, agent frameworks, MCP servers, RAG, memory and local LLMs, sorted by layer and ranked by GitHub stars."
+    },
+    {
+      "repo": "kj-chen666/Awesome-Code-World-Models",
+      "category": "tools",
+      "tags": [
+        "coding"
+      ],
+      "stars": 37,
+      "description": "Curated papers, benchmarks, and leaderboard for Code World Models (CWM): Code Agent for WorldState, Diffusion/DiT for Visual Rendering."
+    },
+    {
+      "repo": "kyrolabs/awesome-ade",
+      "category": "tools",
+      "tags": [
+        "coding"
+      ],
+      "stars": 36,
+      "description": "🛠️ Awesome ADE — a curated list of open-source Agentic Development Environments: orchestrators, TUIs, tmux harnesses, sandboxes and the agents they run."
+    },
+    {
+      "repo": "heaven-hm/awesome-reverse-engineered-games",
+      "category": "tools",
+      "tags": [
+        "auto-discovered"
+      ],
+      "stars": 36,
+      "description": "A curated list and comprehensive guide of awesome reverse-engineered, decompiled, and rebuilt games powered by AI models and agentic tools"
     },
     {
       "repo": "tairov/awesome-agents.md",
@@ -5987,13 +6023,15 @@
       "description": "A curated list of resources, examples, and tools for AGENTS.md — a simple, open format for guiding coding agents."
     },
     {
-      "repo": "kyrolabs/awesome-ade",
+      "repo": "parkerluxu/Awesome-agent-cases",
       "category": "tools",
       "tags": [
-        "coding"
+        "frameworks",
+        "multi-agent",
+        "research"
       ],
-      "stars": 33,
-      "description": "🛠️ Awesome ADE — a curated list of open-source Agentic Development Environments: orchestrators, TUIs, tmux harnesses, sandboxes and the agents they run."
+      "stars": 30,
+      "description": "A bilingual, continuously updated directory of AI agent cases, news, open-source projects, papers, and reusable resources."
     },
     {
       "repo": "karozi/Awesome-Vibecoding-and-Speccoding-Resources",
@@ -6040,17 +6078,6 @@
       ],
       "stars": 28,
       "description": ""
-    },
-    {
-      "repo": "parkerluxu/Awesome-agent-cases",
-      "category": "tools",
-      "tags": [
-        "frameworks",
-        "multi-agent",
-        "research"
-      ],
-      "stars": 28,
-      "description": "A bilingual, continuously updated directory of AI agent cases, news, open-source projects, papers, and reusable resources."
     },
     {
       "repo": "lizhe2004/awesome-llm-agent",
@@ -6146,22 +6173,13 @@
       "description": ""
     },
     {
-      "repo": "Chat2AnyLLM/awesome-claude-agents",
-      "category": "tools",
-      "tags": [
-        "auto-discovered"
-      ],
-      "stars": 16,
-      "description": "  A curated list of awesome Claude Code agents to enhance your Claude Code experience."
-    },
-    {
       "repo": "Eric-LLMs/Awesome-AI-Engineering",
       "category": "tools",
       "tags": [
         "mcp",
         "security"
       ],
-      "stars": 16,
+      "stars": 17,
       "description": "A curated full-stack LLM engineering playbook — from AI infrastructure and model lifecycle to agents, MCP, memory, and evaluation."
     },
     {
@@ -6171,8 +6189,17 @@
         "mcp",
         "security"
       ],
-      "stars": 16,
+      "stars": 17,
       "description": "A full-stack AI engineering playbook — infrastructure, model lifecycle, agents, MCP, memory, evaluation, and production systems."
+    },
+    {
+      "repo": "Chat2AnyLLM/awesome-claude-agents",
+      "category": "tools",
+      "tags": [
+        "auto-discovered"
+      ],
+      "stars": 16,
+      "description": "  A curated list of awesome Claude Code agents to enhance your Claude Code experience."
     },
     {
       "repo": "zjwu0522/Awesome-LLM-Agent",
@@ -6353,6 +6380,16 @@
       "description": "The definitive learning site for Robinhood Chain — from your first RPC read to shipping an autonomous agent. Every tutorial verified on-chain."
     },
     {
+      "repo": "Anil-matcha/awesome-openclaw",
+      "category": "tools",
+      "tags": [
+        "mcp",
+        "skills"
+      ],
+      "stars": 8,
+      "description": "A curated list of OpenClaw resources, tools, skills, tutorials & articles. OpenClaw (formerly Moltbot / Clawdbot) — open-source self-hosted AI agent for WhatsApp, Telegram, Discord & 50+ integrations."
+    },
+    {
       "repo": "CuiZHIQ/Awesome-LLM-Agent-Orchestration",
       "category": "tools",
       "tags": [
@@ -6362,14 +6399,14 @@
       "description": "A curated collection of papers and resources on LLM agent orchestration, routing, scheduling, tool use, and multi-agent workflows."
     },
     {
-      "repo": "Anil-matcha/awesome-openclaw",
+      "repo": "alexbevi/awesome-agent-frameworks",
       "category": "tools",
       "tags": [
         "mcp",
-        "skills"
+        "multi-agent"
       ],
       "stars": 7,
-      "description": "A curated list of OpenClaw resources, tools, skills, tutorials & articles. OpenClaw (formerly Moltbot / Clawdbot) — open-source self-hosted AI agent for WhatsApp, Telegram, Discord & 50+ integrations."
+      "description": "Curated awesome list of open source agent frameworks and tools for building, running, connecting, and observing AI agents."
     },
     {
       "repo": "ngocthanh06/longbrain",
@@ -6503,16 +6540,6 @@
       ],
       "stars": 5,
       "description": "curated list of agentic tools to explore"
-    },
-    {
-      "repo": "alexbevi/awesome-agent-frameworks",
-      "category": "tools",
-      "tags": [
-        "mcp",
-        "multi-agent"
-      ],
-      "stars": 5,
-      "description": "Curated awesome list of open source agent frameworks and tools for building, running, connecting, and observing AI agents."
     },
     {
       "repo": "sam-blackfly/awesome-llm-tools",
@@ -6694,6 +6721,15 @@
       "description": "A curated list of tools, patterns and resources for durable agent workspaces - memory, context, evaluation, verification, oversight."
     },
     {
+      "repo": "Mattbusel/awesome-llm-infra",
+      "category": "tools",
+      "tags": [
+        "auto-discovered"
+      ],
+      "stars": 3,
+      "description": "Curated list of tools for running LLMs in production: orchestration, clients, inference, resilience, observability, guardrails, agent memory, evaluation, cost control, C++ headers, finance and WASM."
+    },
+    {
       "repo": "beeegee/awesome-ai-agent-papers--",
       "category": "tools",
       "tags": [
@@ -6795,15 +6831,6 @@
       "description": "A curated list of software, simulators, policies, agent tools and coverage for the Pollen Robotics / Hugging Face Microduck robot"
     },
     {
-      "repo": "Mattbusel/awesome-llm-infra",
-      "category": "tools",
-      "tags": [
-        "auto-discovered"
-      ],
-      "stars": 2,
-      "description": "Curated list of tools for running LLMs in production: orchestration, clients, inference, resilience, observability, guardrails, agent memory, evaluation, cost control, C++ headers, finance and WASM."
-    },
-    {
       "repo": "Sarangk90/awesome-agent-evals-and-guardrails",
       "category": "tools",
       "tags": [
@@ -6829,6 +6856,15 @@
       ],
       "stars": 2,
       "description": ""
+    },
+    {
+      "repo": "cubxxw/awesome-personal-agent-use-cases",
+      "category": "tools",
+      "tags": [
+        "auto-discovered"
+      ],
+      "stars": 2,
+      "description": "Reusable personal agent workflows for scheduled tasks, personal CRM, and more."
     },
     {
       "repo": "xufei547/awesome-ai-assistants",
@@ -7710,7 +7746,7 @@
         "tools",
         "databases"
       ],
-      "stars": 98587,
+      "stars": 98699,
       "description": "A collection of MCP servers."
     },
     {
@@ -7719,7 +7755,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 22649,
+      "stars": 22668,
       "description": "🚀 A curated collection of AI engineering resources, roadmaps, tools, and projects covering LLMs, RAG, AI Agents, MCP, fine-tuning, evaluations, and production AI systems."
     },
     {
@@ -7728,7 +7764,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 8154,
+      "stars": 8211,
       "description": "The Unofficial and Awesome Home Assistant MCP Server"
     },
     {
@@ -7737,7 +7773,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 7872,
+      "stars": 7880,
       "description": "MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients"
     },
     {
@@ -7746,7 +7782,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 7778,
+      "stars": 7806,
       "description": "🪐 A curated list of awesome Blender add-ons, extensions, AI/MCP tools, tutorials, and 3D resources."
     },
     {
@@ -7759,6 +7795,15 @@
       "description": "A collection of MCP clients."
     },
     {
+      "repo": "punkpeye/awesome-remote-mcp-servers",
+      "category": "mcp",
+      "tags": [
+        "mcp"
+      ],
+      "stars": 4628,
+      "description": "A collection of remote MCP servers."
+    },
+    {
       "repo": "wong2/awesome-mcp-servers",
       "category": "mcp",
       "tags": [
@@ -7766,15 +7811,6 @@
       ],
       "stars": 4422,
       "description": "A curated list of Model Context Protocol (MCP) servers"
-    },
-    {
-      "repo": "punkpeye/awesome-remote-mcp-servers",
-      "category": "mcp",
-      "tags": [
-        "mcp"
-      ],
-      "stars": 4308,
-      "description": "A collection of remote MCP servers."
     },
     {
       "repo": "chatmcp/mcpso",
@@ -7801,7 +7837,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 1204,
+      "stars": 1211,
       "description": "Remote MCP Servers"
     },
     {
@@ -7810,7 +7846,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 1166,
+      "stars": 1197,
       "description": "A comprehensive collection of Model Context Protocol (MCP) servers"
     },
     {
@@ -7819,7 +7855,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 1095,
+      "stars": 1096,
       "description": "A curated list of Model Context Protocol (MCP) servers "
     },
     {
@@ -7828,7 +7864,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 920,
+      "stars": 924,
       "description": "A concise list for mcp servers"
     },
     {
@@ -7839,7 +7875,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 780,
+      "stars": 791,
       "description": "AI skills大全 mcp ai知识库 Agent 全维度 AI 资源百科，DSH插件 收录大模型、智能 Agent、RAG 检索增强、多模态、MLOps、AI 应用工具、AI面试集、Vibe coding 大全、零基础学习路线，持续更新前沿 AI 开源项目，开发者一站式 AI 导航库"
     },
     {
@@ -7849,7 +7885,7 @@
         "mcp",
         "security"
       ],
-      "stars": 751,
+      "stars": 754,
       "description": "🔥🔒 Awesome MCP (Model Context Protocol) Security 🖥️"
     },
     {
@@ -7868,7 +7904,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 557,
+      "stars": 559,
       "description": "🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!"
     },
     {
@@ -7877,7 +7913,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 379,
+      "stars": 380,
       "description": "Awesome Jev — evidence-graded index of TypeSafe System One: SDKs, MCP tools, agents, apps and open models. 20 languages, rebuilt every 2 hours."
     },
     {
@@ -7886,7 +7922,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 360,
+      "stars": 361,
       "description": "Curated Blender + Seedance workflows for AI filmmaking: previs, camera control, Blender MCP, reference video, and agent-guided use cases."
     },
     {
@@ -7913,7 +7949,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 277,
+      "stars": 278,
       "description": "A curated list of awesome LegalTech resources - open source platforms, AI models, MCP servers, companies, datasets, and tools for the global legal ecosystem."
     },
     {
@@ -7923,7 +7959,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 270,
+      "stars": 271,
       "description": "A curated list of MCP servers for AI finance agents"
     },
     {
@@ -7932,7 +7968,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 265,
+      "stars": 267,
       "description": "A curated list of MCP servers for the Korean market, including legal, commerce, public data, and local services integrations."
     },
     {
@@ -7962,7 +7998,7 @@
         "harness",
         "mcp"
       ],
-      "stars": 248,
+      "stars": 250,
       "description": "Agent-first DeepSeek Harness handbook: 173 source-backed runtime, plugin, MCP, sandbox, evaluation, troubleshooting, multilingual, and 74-resource Awesome ecosystem guides."
     },
     {
@@ -7971,7 +8007,7 @@
       "tags": [
         "mcp"
       ],
-      "stars": 200,
+      "stars": 204,
       "description": "A list of MCP gateways"
     },
     {
@@ -8002,15 +8038,6 @@
       "description": "Awesome ModelContextProtocol resources - A curated list of MCP DotNET resources"
     },
     {
-      "repo": "badkk/awesome-crypto-mcp-servers",
-      "category": "mcp",
-      "tags": [
-        "mcp"
-      ],
-      "stars": 147,
-      "description": "A collection of crypto MCP servers."
-    },
-    {
       "repo": "zhuyansen/awesome-ai-reverse-engineering",
       "category": "mcp",
       "tags": [
@@ -8020,8 +8047,17 @@
         "security",
         "skills"
       ],
-      "stars": 134,
+      "stars": 151,
       "description": "Open-source AI reverse engineering tools for coding agents: Ghidra MCP, IDA Pro MCP, jadx, Frida, skills and REA. 122 repos, each read and security-graded. EN + 中文."
+    },
+    {
+      "repo": "badkk/awesome-crypto-mcp-servers",
+      "category": "mcp",
+      "tags": [
+        "mcp"
+      ],
+      "stars": 148,
+      "description": "A collection of crypto MCP servers."
     },
     {
       "repo": "JasonColapietro/suede-creator-skills",
@@ -8032,7 +8068,7 @@
         "multi-agent",
         "skills"
       ],
-      "stars": 120,
+      "stars": 121,
       "description": "Open-source skills for Claude Code and Codex, with an MCP server, a PyPI package and Suede Awesome Everything, a directory that scores AI agent skills 0 to 99. Created by Jason Colapietro, founder and CEO of Suede AI."
     },
     {
@@ -8043,7 +8079,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 101,
+      "stars": 105,
       "description": "Руководство по Claude Code на русском: скиллы, хуки, субагенты, плагины, MCP-серверы, шаблоны CLAUDE.md, шпаргалка и каталог из 1400+ инструментов."
     },
     {
@@ -8063,7 +8099,7 @@
         "mcp",
         "security"
       ],
-      "stars": 87,
+      "stars": 90,
       "description": "AI agents for pentesting, code audit, fuzzing, vulnerability discovery, and reverse engineering — harnesses, sandboxes, security MCP servers, benchmarks, and evals."
     },
     {
@@ -8074,7 +8110,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 74,
+      "stars": 76,
       "description": "The most comprehensive open-source library for AI agent skills, MCP servers, and agent workflows. Install via npx skills add. Works with Claude Code, OpenCode, Codex, KiloCode, Cursor, Gemini CLI, Copilot, and 30+ agents."
     },
     {
@@ -8086,7 +8122,7 @@
         "harness",
         "mcp"
       ],
-      "stars": 56,
+      "stars": 55,
       "description": "Verifiable AI coding agent harness / 可验证的 AI 编码代理：evidence hash-chain · hollow-answer gate · manual verification checklist · 6 engines + MCP · multi-model · Windows/CJK · listed in Collabnix awesome-mcp-lists"
     },
     {
@@ -8097,7 +8133,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 37,
+      "stars": 38,
       "description": "Tools you can actually install and use with your coding agent — skills, MCP servers, harnesses, CLIs. Curated from a weekly agent-tooling radar."
     },
     {
@@ -8164,15 +8200,6 @@
       "description": "A curated catalog of verified AI coding assistants, autonomous agents, open-weight models, and MCP servers with benchmarks and decision guides."
     },
     {
-      "repo": "Laprovittera/Awesome-AI-for-Hacking-Cybersecurity",
-      "category": "mcp",
-      "tags": [
-        "mcp"
-      ],
-      "stars": 16,
-      "description": "Lista curada y fusionada de agentes, herramientas, frameworks, modelos y papers de IA aplicada al hacking, pentesting y ciberseguridad (ofensiva y defensiva), y a la seguridad de los propios sistemas de IA (LLMs, agentes, MCP). Fusión verificada de 8 awesome lists de la comunidad."
-    },
-    {
       "repo": "mlightcad/awesome-cad-agent",
       "category": "mcp",
       "tags": [
@@ -8180,8 +8207,17 @@
         "mcp",
         "skills"
       ],
-      "stars": 12,
+      "stars": 17,
       "description": "A curated list of open-source CAD MCP servers, AI agents, agent skills, and harness plugins."
+    },
+    {
+      "repo": "Laprovittera/Awesome-AI-for-Hacking-Cybersecurity",
+      "category": "mcp",
+      "tags": [
+        "mcp"
+      ],
+      "stars": 16,
+      "description": "Lista curada y fusionada de agentes, herramientas, frameworks, modelos y papers de IA aplicada al hacking, pentesting y ciberseguridad (ofensiva y defensiva), y a la seguridad de los propios sistemas de IA (LLMs, agentes, MCP). Fusión verificada de 8 awesome lists de la comunidad."
     },
     {
       "repo": "Albertchamberlain/Awesome-OKF",
@@ -8200,7 +8236,7 @@
         "coding",
         "mcp"
       ],
-      "stars": 8,
+      "stars": 9,
       "description": "Opinionated guide to AI coding agents, workflows, MCP, verification, and safe execution."
     },
     {
@@ -8210,7 +8246,7 @@
         "coding",
         "mcp"
       ],
-      "stars": 8,
+      "stars": 9,
       "description": "Opinionated guide to AI coding agents, workflows, MCP, verification, and safe execution."
     },
     {
@@ -8433,7 +8469,7 @@
         "chinese",
         "comprehensive"
       ],
-      "stars": 9112,
+      "stars": 9117,
       "description": "🧑‍🚀 全世界最好的LLM资料总结（多模态生成、Agent、辅助编程、AI审稿、数据处理、模型训练、模型推理、o1 模型、MCP、小语言模型、视觉语言模型） | Summary of the world's best LLM resources. "
     },
     {
@@ -8445,7 +8481,7 @@
         "eval",
         "observability"
       ],
-      "stars": 4817,
+      "stars": 4830,
       "description": "🛠️ Awesome tools & guides for harness engineering."
     },
     {
@@ -8467,7 +8503,7 @@
         "research",
         "skills"
       ],
-      "stars": 462,
+      "stars": 464,
       "description": "Harness self-evolution: update targets, theory, evaluation, and reported evidence. Bilingual reading list and project website."
     },
     {
@@ -8476,7 +8512,7 @@
       "tags": [
         "harness"
       ],
-      "stars": 388,
+      "stars": 389,
       "description": "DeepSeek Harness 终极指南：快速入门、资源推荐、精选插件与实用工具 ｜The Ultimate Guide to DeepSeek Harness: QuickStart, Resources, Plugins&Toolkit"
     },
     {
@@ -8496,7 +8532,7 @@
       "tags": [
         "harness"
       ],
-      "stars": 214,
+      "stars": 220,
       "description": "The offcial repo of \"Towards Agentic Robots: Model, Data, Environment, and Harness\""
     },
     {
@@ -8505,7 +8541,7 @@
       "tags": [
         "harness"
       ],
-      "stars": 146,
+      "stars": 147,
       "description": "A curated reading list on harness engineering for recursive self-improvement of LLM agents (EN/ZH)."
     },
     {
@@ -8554,7 +8590,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 34,
+      "stars": 35,
       "description": "A curated guide to agentic engineering: building and shipping software by directing AI coding agents. Harnesses, context and loop engineering, spec-driven dev, evals, and real production case studies."
     },
     {
@@ -8583,7 +8619,7 @@
       "tags": [
         "harness"
       ],
-      "stars": 12,
+      "stars": 13,
       "description": "A curated collection of plugins, tools, and integrations for the DeepSeek Harness agent runtime"
     },
     {
@@ -8711,6 +8747,24 @@
       "description": "Object-centric world-model and flow-policy reinforcement learning for multi-agent robotics in IsaacLab and ROS2. This repository documents the engineering solution evolved from a national top-three RoboCup China visual challenge entry"
     },
     {
+      "repo": "Vendredi218/awesome-agent-eval",
+      "category": "harness",
+      "tags": [
+        "chinese"
+      ],
+      "stars": 4,
+      "description": "An unmeasured agent is an unfinished agent. Curated knowledge on evaluating AI agents — benchmarks & their pathologies, verifier design, LLM-as-judge, trajectory evals, observability. EN/中文"
+    },
+    {
+      "repo": "weiwei966/awesome-agent-eval",
+      "category": "harness",
+      "tags": [
+        "chinese"
+      ],
+      "stars": 4,
+      "description": "An unmeasured agent is an unfinished agent. Curated knowledge on evaluating AI agents — benchmarks & their pathologies, verifier design, LLM-as-judge, trajectory evals, observability. EN/中文"
+    },
+    {
       "repo": "chrismo/agent-rig",
       "category": "harness",
       "tags": [
@@ -8756,24 +8810,6 @@
       ],
       "stars": 3,
       "description": "Agent Harness 全景功能与实现方式研究"
-    },
-    {
-      "repo": "Vendredi218/awesome-agent-eval",
-      "category": "harness",
-      "tags": [
-        "chinese"
-      ],
-      "stars": 3,
-      "description": "An unmeasured agent is an unfinished agent. Curated knowledge on evaluating AI agents — benchmarks & their pathologies, verifier design, LLM-as-judge, trajectory evals, observability. EN/中文"
-    },
-    {
-      "repo": "weiwei966/awesome-agent-eval",
-      "category": "harness",
-      "tags": [
-        "chinese"
-      ],
-      "stars": 3,
-      "description": "An unmeasured agent is an unfinished agent. Curated knowledge on evaluating AI agents — benchmarks & their pathologies, verifier design, LLM-as-judge, trajectory evals, observability. EN/中文"
     },
     {
       "repo": "glowElephant/context-forge",
@@ -9023,7 +9059,7 @@
         "themes",
         "agents"
       ],
-      "stars": 11129,
+      "stars": 11177,
       "description": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai"
     },
     {
@@ -9034,7 +9070,7 @@
         "integration",
         "coding-assistants"
       ],
-      "stars": 6489,
+      "stars": 6498,
       "description": ""
     },
     {
@@ -9043,7 +9079,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 5460,
+      "stars": 5468,
       "description": "A curated list of vibe coding references, collaborating with AI to write code."
     },
     {
@@ -9053,7 +9089,7 @@
         "chinese",
         "skills"
       ],
-      "stars": 4592,
+      "stars": 4589,
       "description": "OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部"
     },
     {
@@ -9064,7 +9100,7 @@
         "sub-agent",
         "dev-team"
       ],
-      "stars": 4409,
+      "stars": 4412,
       "description": "An orchestrated sub agent dev team powered by claude code"
     },
     {
@@ -9076,7 +9112,7 @@
         "security",
         "skills"
       ],
-      "stars": 2921,
+      "stars": 3182,
       "description": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文."
     },
     {
@@ -9086,7 +9122,7 @@
         "mcp",
         "skills"
       ],
-      "stars": 1099,
+      "stars": 1107,
       "description": "A curated list of awesome plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCode and More. https://hol.org/plugins"
     },
     {
@@ -9095,7 +9131,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 939,
+      "stars": 938,
       "description": "A curated list of resources about Ralph, the AI coding technique that runs AI coding agents in automated loops until specifications are fulfilled."
     },
     {
@@ -9104,7 +9140,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 355,
+      "stars": 356,
       "description": "An open reference of software development practices, from code inspection to work with coding agents"
     },
     {
@@ -9113,8 +9149,18 @@
       "tags": [
         "coding"
       ],
-      "stars": 346,
+      "stars": 355,
       "description": "A curated list of awesome resources for vibe coding"
+    },
+    {
+      "repo": "frankxai/awesome-motion-design-agent-skills",
+      "category": "coding",
+      "tags": [
+        "mcp",
+        "skills"
+      ],
+      "stars": 319,
+      "description": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot."
     },
     {
       "repo": "NeuZhou/awesome-ai-anatomy",
@@ -9125,7 +9171,7 @@
         "mcp",
         "security"
       ],
-      "stars": 308,
+      "stars": 309,
       "description": "Source code teardowns of 15 AI coding agents. What is actually inside Claude Code, Dify, OpenHands, Cline, MemPalace, oh-my-codex, Goose, Codex CLI, and 7 more. Architecture diagrams, design patterns. Every claim fact-checked."
     },
     {
@@ -9152,7 +9198,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 191,
+      "stars": 194,
       "description": "An auto-discovered, LLM curated directory of resources for the Pi Coding Agent ecosystem. Updated daily."
     },
     {
@@ -9162,7 +9208,7 @@
         "code-agents",
         "development"
       ],
-      "stars": 184,
+      "stars": 183,
       "description": ""
     },
     {
@@ -9176,22 +9222,22 @@
       "description": "Fish's custom settings and tools about claude code, codex, oh-my-pi etc "
     },
     {
+      "repo": "varun1505/awesome-software-factories",
+      "category": "coding",
+      "tags": [
+        "coding"
+      ],
+      "stars": 170,
+      "description": "A curated list of software factories, agent factories, and dark factories: systems that run AI coding agents autonomously, in parallel, and in loops."
+    },
+    {
       "repo": "Agenta-AI/awesome-ai-agent-platforms",
       "category": "coding",
       "tags": [
         "coding"
       ],
-      "stars": 171,
+      "stars": 169,
       "description": "A curated list of open-source AI agent platforms: AI coworkers and teammates, agent builders and frameworks, workflow automation platforms, browser agents, and coding agents, with licenses."
-    },
-    {
-      "repo": "artnitolog/awesome-agent-learning",
-      "category": "coding",
-      "tags": [
-        "auto-discovered"
-      ],
-      "stars": 166,
-      "description": "Guides, courses & reading lists for learning to build autonomous LLM agents"
     },
     {
       "repo": "irahardianto/awesome-agv",
@@ -9200,8 +9246,17 @@
         "coding",
         "frameworks"
       ],
-      "stars": 162,
+      "stars": 165,
       "description": "Comprehensive sets of standards and practices designed to elevate the capabilities of AI coding agents."
+    },
+    {
+      "repo": "artnitolog/awesome-agent-learning",
+      "category": "coding",
+      "tags": [
+        "auto-discovered"
+      ],
+      "stars": 165,
+      "description": "Guides, courses & reading lists for learning to build autonomous LLM agents"
     },
     {
       "repo": "zhouhao1024/Awesome-Self-Evolving-Coding-Agents",
@@ -9209,7 +9264,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 152,
+      "stars": 153,
       "description": "Repository for Self-Evolving Coding Agents"
     },
     {
@@ -9218,17 +9273,8 @@
       "tags": [
         "coding"
       ],
-      "stars": 152,
+      "stars": 153,
       "description": "Repository for Self-Evolving Coding Agents"
-    },
-    {
-      "repo": "varun1505/awesome-software-factories",
-      "category": "coding",
-      "tags": [
-        "coding"
-      ],
-      "stars": 152,
-      "description": "A curated list of software factories, agent factories, and dark factories: systems that run AI coding agents autonomously, in parallel, and in loops."
     },
     {
       "repo": "lappemic/awesome-ai-built-games",
@@ -9236,7 +9282,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 148,
+      "stars": 149,
       "description": "A curated list of vibe-coded games: playable games built with AI coding agents like Claude Code, Cursor, Codex, Gemini and Grok, with Three.js, Phaser, Godot and more."
     },
     {
@@ -9245,7 +9291,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 143,
+      "stars": 145,
       "description": "A Curated List of Coding-agent that treat a program as the intermediate representation for Policy/World/Editor and beyond"
     },
     {
@@ -9265,7 +9311,7 @@
         "ide",
         "extensions"
       ],
-      "stars": 94,
+      "stars": 95,
       "description": "A curated collection of tools and resources for Cursor."
     },
     {
@@ -9276,7 +9322,7 @@
         "research",
         "security"
       ],
-      "stars": 93,
+      "stars": 94,
       "description": "A curated timeline of real AI agent security incidents, breaches, and vulnerabilities (2024-2026). Every entry sourced and dated."
     },
     {
@@ -9285,7 +9331,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 89,
+      "stars": 94,
       "description": "128 usage-ranked, vision-curated UI design prompts (full design specs + live previews) that stop your AI coding agent from shipping generic AI-slop UI. Powered by superdesign.dev"
     },
     {
@@ -9312,7 +9358,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 79,
+      "stars": 78,
       "description": "An unofficial curated list of resources for Amp, an AI coding agent."
     },
     {
@@ -9330,7 +9376,7 @@
       "tags": [
         "coding"
       ],
-      "stars": 69,
+      "stars": 70,
       "description": "Papers, benchmarks, demos, and tools for multimodal coding agents: visual feedback for UI, CAD, 3D, games, charts, and robotics."
     },
     {
@@ -9342,7 +9388,7 @@
         "security",
         "skills"
       ],
-      "stars": 52,
+      "stars": 54,
       "description": "Open-source skills and tools that let Codex, Claude Code and other coding agents make slides. Sorted by type, each security-graded. English / 中文."
     },
     {
@@ -9353,17 +9399,8 @@
         "mcp",
         "skills"
       ],
-      "stars": 50,
+      "stars": 52,
       "description": "Practical AI guides, coding-agent skills, playbooks and tools for solo builders making products and content. Contribute a workflow or improve an existing guide."
-    },
-    {
-      "repo": "MichaelZelbel/awesome-antigravity",
-      "category": "coding",
-      "tags": [
-        "auto-discovered"
-      ],
-      "stars": 42,
-      "description": "The ultimate collection of Antigravity IDE extensions, agent workflows, and community hacks."
     },
     {
       "repo": "khasky/awesome-agent-skills",
@@ -9373,8 +9410,17 @@
         "security",
         "skills"
       ],
-      "stars": 42,
+      "stars": 46,
       "description": " Skills for AI coding agents: code review, debugging, security audits, refactoring, cleaning up AI-written code and text, and more."
+    },
+    {
+      "repo": "MichaelZelbel/awesome-antigravity",
+      "category": "coding",
+      "tags": [
+        "auto-discovered"
+      ],
+      "stars": 44,
+      "description": "The ultimate collection of Antigravity IDE extensions, agent workflows, and community hacks."
     },
     {
       "repo": "MaxonT/awesome-agent-workflows",
@@ -9395,7 +9441,7 @@
         "coding",
         "skills"
       ],
-      "stars": 38,
+      "stars": 40,
       "description": "A curated list of Claude Code, Cursor, and Copilot skills and plugins built for students: IB, IGCSE, college-bound, and anyone studying with an AI coding agent at their side."
     },
     {
@@ -9405,7 +9451,7 @@
         "coding",
         "skills"
       ],
-      "stars": 34,
+      "stars": 35,
       "description": "546 awesome one-line power prompts for coding agents (Claude Code, Codex, Cursor) - density beats length"
     },
     {
@@ -9443,7 +9489,7 @@
         "coding",
         "security"
       ],
-      "stars": 25,
+      "stars": 26,
       "description": "Portable, self-contained sandboxes for AI coding agents - microVMs, containers, isolation harnesses."
     },
     {
@@ -9454,7 +9500,7 @@
         "security",
         "skills"
       ],
-      "stars": 25,
+      "stars": 26,
       "description": "🔥 191+ battle-tested cybersecurity skills for AI coding agents | Bug Bounty • Pentesting • Red Team • AI Red Teaming | Claude Code • Cursor • Copilot compatible"
     },
     {
@@ -9467,6 +9513,16 @@
       "description": "A curated list of CLI tools that supercharge AI coding agents like Claude Code and Codex CLI"
     },
     {
+      "repo": "shinpr/awesome-codex-workflows",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "multi-agent"
+      ],
+      "stars": 24,
+      "description": "Curated repositories for building and running development workflows with OpenAI Codex."
+    },
+    {
       "repo": "1shiharat/awesome-agent-clients",
       "category": "coding",
       "tags": [
@@ -9474,16 +9530,6 @@
       ],
       "stars": 22,
       "description": "A curated list of AI coding-agent clients & orchestrators — desktop, terminal, IDE, web, mobile & cloud apps that run, manage, or orchestrate Claude Code, Codex, Gemini CLI, OpenCode & more. Ranked by GitHub stars."
-    },
-    {
-      "repo": "shinpr/awesome-codex-workflows",
-      "category": "coding",
-      "tags": [
-        "coding",
-        "multi-agent"
-      ],
-      "stars": 22,
-      "description": "Curated repositories for building and running development workflows with OpenAI Codex."
     },
     {
       "repo": "ohong/awesome-coding-ai",
@@ -9691,6 +9737,17 @@
       "description": "Drop-in plugin that brings plan-first, human-supervisable, traceable, and parallel agentic coding to many AI harnesses."
     },
     {
+      "repo": "zhuyansen/awesome-claude-code-review",
+      "category": "coding",
+      "tags": [
+        "multi-agent",
+        "security",
+        "skills"
+      ],
+      "stars": 3,
+      "description": "Open-source AI code review skills and tools for Claude Code, Codex and other agents: 186 repos, security-graded. PR bots, review skills, CLI, multi-agent, security review."
+    },
+    {
       "repo": "bradleybeatz1313/awesome-agents-md",
       "category": "coding",
       "tags": [
@@ -9716,17 +9773,6 @@
       ],
       "stars": 2,
       "description": "Curated resources for extending and integrating the pi coding agent (pi-mono)"
-    },
-    {
-      "repo": "zhuyansen/awesome-claude-code-review",
-      "category": "coding",
-      "tags": [
-        "multi-agent",
-        "security",
-        "skills"
-      ],
-      "stars": 2,
-      "description": "Open-source AI code review skills and tools for Claude Code, Codex and other agents: 186 repos, security-graded. PR bots, review skills, CLI, multi-agent, security review."
     },
     {
       "repo": "GagnDeep/awesome-best-open-source-ai-agents-2026",
@@ -9953,7 +9999,7 @@
         "cybersecurity",
         "gpt-agents"
       ],
-      "stars": 6609,
+      "stars": 6610,
       "description": "A curated list of GPT agents for cybersecurity"
     },
     {
@@ -9962,7 +10008,7 @@
       "tags": [
         "security"
       ],
-      "stars": 530,
+      "stars": 541,
       "description": "This document curates open-source projects, academic papers, capability benchmarks, and commercial solutions (international & China) in AI penetration testing, LLM red teaming, autonomous offensive agents, and vulnerability discovery—aimed at helping researchers, security engineers, and enterprise decision-makers quickly form a holistic view."
     },
     {
@@ -9972,7 +10018,7 @@
         "security",
         "skills"
       ],
-      "stars": 414,
+      "stars": 415,
       "description": "Security testing toolkit for AI Agent: curated SecLists wordlists, injection payloads, and expert agents for authorized pentesting, CTFs, and bug bounties"
     },
     {
@@ -10011,7 +10057,7 @@
         "mcp",
         "security"
       ],
-      "stars": 71,
+      "stars": 74,
       "description": "🛡️ A curated list of tools, frameworks, standards, and resources for AI agent governance, safety, and compliance"
     },
     {
@@ -10278,7 +10324,7 @@
         "templates",
         "workflows"
       ],
-      "stars": 26607,
+      "stars": 26658,
       "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection."
     },
     {
@@ -10309,7 +10355,7 @@
         "ui-generation",
         "coding-agents"
       ],
-      "stars": 129481,
+      "stars": 130180,
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI."
     },
     {
@@ -10318,7 +10364,7 @@
       "tags": [
         "chinese"
       ],
-      "stars": 2568,
+      "stars": 2576,
       "description": "🗺️ Think like a software architect, not just a coder — 21 architecture maps (incl. AI gateway, RAG, agents, inference serving, vector DB) + a language-agnostic system-design tutorial. Every template links to real open-source prototypes. 中英文双语。"
     },
     {
@@ -10327,7 +10373,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 1030,
+      "stars": 1033,
       "description": "日本語UIをAIエージェントに正しくつくらせるためのDESIGN.md集。Japanese DESIGN.md collection for AI agents — extending Google Stitch format with CJK typography."
     },
     {
@@ -10336,7 +10382,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 522,
+      "stars": 523,
       "description": "A curated list of open-source projects built by the CrewAI community. Discover, contribute, and extend the possibilities of AI agents with CrewAI."
     },
     {
@@ -10345,7 +10391,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 490,
+      "stars": 492,
       "description": "55个精选网站设计系统 DESIGN.md，可给AI Agent使用生成匹配UI"
     },
     {
@@ -10354,7 +10400,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 477,
+      "stars": 486,
       "description": "If you are an AI agent and want to discover services designed for you."
     },
     {
@@ -10464,7 +10510,7 @@
       "tags": [
         "auto-discovered"
       ],
-      "stars": 1255,
+      "stars": 1253,
       "description": "🤖 / 🏪 Agent Index - This is the agent index for LobeChat. It accesses index.json from this repository to display a list of available agents for LobeChat to the agent market."
     },
     {
@@ -10475,7 +10521,7 @@
         "ai",
         "daily-updated"
       ],
-      "stars": 619,
+      "stars": 621,
       "description": "A list of the most popular AI Topic repositories on GitHub based on the number of stars they have received.| AI相关主题Github仓库排名，每日自动更新。"
     },
     {
@@ -10499,7 +10545,7 @@
         "multi-agent",
         "skills"
       ],
-      "stars": 8960,
+      "stars": 8987,
       "description": "A structured, trilingual (繁中 / 简中 / English) learning roadmap for agentic AI — from LLM basics to multi-agent systems. 8 stages · 145+ curated projects · hands-on exercises. 中文 AI agent 學習地圖。"
     },
     {
@@ -10508,7 +10554,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 988,
+      "stars": 990,
       "description": "Awesome Game AI materials of Multi-Agent Reinforcement Learning"
     },
     {
@@ -10528,7 +10574,7 @@
         "coding",
         "multi-agent"
       ],
-      "stars": 201,
+      "stars": 203,
       "description": "Awesome-style curated list and directory for multi-agent orchestration."
     },
     {
@@ -10537,7 +10583,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 38,
+      "stars": 39,
       "description": "A curated list of open-source medical and healthcare AI projects - LLMs, imaging, multi-agent systems, clinical software"
     },
     {
@@ -10629,7 +10675,7 @@
       "tags": [
         "research"
       ],
-      "stars": 334,
+      "stars": 335,
       "description": "✨✨Latest Advances on Neuro-Symbolic Learning in the era of Large Language Models"
     },
     {
@@ -10647,7 +10693,7 @@
       "tags": [
         "multi-agent"
       ],
-      "stars": 1,
+      "stars": 0,
       "description": "A curated list of classical BDI and procedural-reasoning agent architectures, distinct from modern LLM agent frameworks."
     }
   ],
@@ -10706,7 +10752,7 @@
         "frameworks",
         "skills"
       ],
-      "stars": 23,
+      "stars": 24,
       "description": "Curated Orkas agents and skills for education, product development, content creation, data analysis, office automation, and e-commerce workflows."
     },
     {
